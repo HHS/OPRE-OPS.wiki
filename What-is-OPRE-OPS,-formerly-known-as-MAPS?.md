@@ -1,6 +1,6 @@
 ## Background
 
-###OPRE OPS, formerly known as MAPS, in a nutshell
+### OPRE OPS, formerly known as MAPS, in a nutshell
 A web application where the Office of Planning, Research, and Evaluation (OPRE) at the Administration for Children and Families (ACF) records and tracks spending so that it can balance its checkbook and plan its budget every year.
 
 ### What is the challenge we’re trying to address? Who experiences it?
