@@ -45,3 +45,47 @@ There have been several work streams within the build to buy phase of the projec
 
 ### Then what? 
 In November 2021, 18F conducted a project audit in response to a new direction announced at the TTS level and, as a consequence, this project’s end date was moved up from Nov 2022 to July 2022. The team regrouped and decided to recommend that we pivot from building to focus on vendor acquisition so that we could leave our partners in the best position possible to continue the work without us.  The partner agreed.
+
+## Acquisition phase of 18F work
+18F moved the acquisition timeline and is focused first and foremost on ensuring we’ve left OPRE with a well-qualified vendor who is set up for success and who OPRE is empowered to manage.
+
+### What are the key deliverables? 
+
+**OPS procurement:** Ensure OPRE has a well-qualified vendor to build OPS, the vendor is set up for success, OPRE is empowered to manage them, and OPRE can keep the lights on with MAPS
+* OPS RFQ, vendor evaluation and selection, post-award management
+* Documentation / vendor hand-off
+* Partner coaching
+* Cloud.gov procurement (facilitate the connection)
+* MAPS O&M contract (light advice on language)
+
+**Tech Lead hiring:** Ensure OPRE is empowered to oversee the vendor’s work
+* Billable labor category, draft PD, candidate evaluation and selection
+* Coaching
+
+**OPS progress:** Continue to demonstrate some progress with OPS to OPRE staff
+* Prototyping: wireframes, mockups, data models, user testing
+* Database: Documentation for test migration of dev DB
+* Infra: CD pipeline for deployment to staging on cloud.gov
+
+## Goals & Impact
+
+OPRE’s top 3 goals (as described in the partner kickoff):
+* Increased capability for OPRE to own the product, avoid vendor lock-in, and effectively select and manage a quality vendor
+* A system that will be easier to modify and maintain as needs change and won’t be reliant on a single point of failure
+* A system that will make it easier for the team to do their jobs, with a simpler interface, flexible and streamlined processes, and more automation.
+
+The project impact that 18F identified as hoping to have: 
+
+**Evidence-based, user-responsive decision making and prioritization**
+* Partner conducts design research and makes product or service decisions based on their findings
+* Helped partner be strategic about spending money by understanding what they really need
+
+**Sustainable systems**
+* Code is better and easier to maintain
+* Time or cost to make regular changes is reduced
+
+**Agile contracts**
+* Reduced vendor lock-in (e.g., agile contracting, shorter periods of performance)
+* Vendor or in-house team (inc gov’t product owner) is in place to support product long term
+* Partner is more confident in their ability to manage work than at the beginning of the project and decisions can be made independently of vendors
+
