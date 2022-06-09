@@ -1,0 +1,40 @@
+## Users
+* Project officers: both CORS and non-CORS/contractors 
+* Team leaders
+* Division directors 
+* System administrators
+* Budget officer 
+* System owner 
+* Project team members 
+
+## OPS user personas
+See Mural link (or download PDF here?)
+
+## OPS user needs & pain points
+Add to this section
+
+## Use cases 
+* See projects I’m assigned to 
+* View contracts 
+* View mods
+* Update mod milestones 
+* Input invoices 
+* Run reports on budget by CAN
+* Allocate invoices to CLINs
+* Run reports on budget by CAN 
+
+## Mapping MAPS
+[Mural](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) or download PDF here?
+
+## “View a Common Accounting Number (CAN)” research plan
+[do we want to include this?](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit?pli=1#heading=h.i1qdr162pygc)
+
+## “View a Common Accounting Number (CAN)” wireframes
+[PDF](https://drive.google.com/drive/u/0/folders/1jslY6qlekE2M7uGH-2gfi7efg04E_r5G)
+
+## Research participant recruitment approach
+Add to this?
+
+## More resources & documentation
+More to include?
+
