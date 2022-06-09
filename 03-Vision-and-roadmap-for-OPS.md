@@ -48,7 +48,7 @@ Security and compliance work includes:
 * Implementing modern best practices for information security, including a zero trust security approach and automated security scanning for vulnerabilities
 * Working with ACF OCIO in a collaborative way to achieve ATO, building on OCIO’s exploration of Agile best practices  
 
-### What would we do next?
+### What will we do next?
 Once our basic workflow is in place, we will need to balance time spent improving this workflow against building additional workflows.  
 
 Improvements to the basic workflow could include things like:
@@ -68,38 +68,29 @@ New workflows and features to deliver on the broader vision of OPS could include
 * Better support for Congressional reporting
 * Integrations with UFMS and other systems of record to pull data automatically
 
-### When is this work happening?
-Approximate timeline:
-June 2021 - May 2022: 18F begins build, works towards ATO
-June 2022 - Sept 2022: 18F assisted acquisition, continues build
-Oct 1, 2022: Target date to onboard vendor
-Oct 2022 - Nov 2022: Vendor onboarding / transition
-Dec 2022 - ?? : Vendor continues build
-Dec 2022 - Mar 2023: 18F post-award management
-
 Phases and key activities:
-Begin Build
-Build towards new & improved workflows to manage projects, contracts, invoices, and budgets
-Prototypes, user interface/experience design, and usability testing
-Systems design (cloud, database, tech stack, API architecture, etc)
-Provision and implement required systems (cloud, database, etc)
-Implement DevSecOps processes
-Migrate, transform, and sync data from Oracle DB 
-Support OPRE in hiring a Tech Lead
-Coach OPRE on real-life agile practices
-Work towards ATO
+* Begin Build
+* Build towards new & improved workflows to manage projects, contracts, invoices, and budgets
+* Prototypes, user interface/experience design, and usability testing
+* Systems design (cloud, database, tech stack, API architecture, etc)
+* Provision and implement required systems (cloud, database, etc)
+* Implement DevSecOps processes
+* Migrate, transform, and sync data from Oracle DB 
+* Support OPRE in hiring a Tech Lead
+* Coach OPRE on real-life agile practices
+* Work towards ATO
 
 Assisted Acquisition
-Product vision, strategy, roadmap, epics, user stories
-RFQ & acquisitions change strategy
-Vendor evaluation & selection
+* Product vision, strategy, roadmap, epics, user stories
+* RFQ & acquisitions change strategy
+* Vendor evaluation & selection
 
 Post-Award Management
-Onboard vendor team
-Transition product and technical ownership
-Advise, coach, navigate bureaucracy, de-risk
+* Onboard vendor team
+* Transition product and technical ownership
+* Advise, coach, navigate bureaucracy, de-risk
 
-Milestones
+### Milestones
 Milestone 0: Prep & Set Up
 Set up team processes; document initial tech choices; document database migration options; determine ATO initiation timeline.
 
