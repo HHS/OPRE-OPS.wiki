@@ -1,4 +1,4 @@
-## Vision statement for the future OPS
+## Vision for the future OPS
 
 ### What will OPS do?
 OPS (OPRE’s Portfolio management System) will empower managers and staff with the visibility they need into OPRE’s research, evaluation, and data activities, as well as streamline budget and administrative tasks. With this system, it will be easy for OPRE to plan and manage projects so they can spend less time managing the work and more time building evidence to improve the lives of children and families.
