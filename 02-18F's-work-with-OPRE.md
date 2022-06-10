@@ -34,15 +34,17 @@ In addition, 18F recommended that OPRE design the new system with extensive user
 ### Then what? 
 OPRE asked 18F to stay on to implement those recommendations.
 
-## Second phase of 18F work (X 2021 - July 2022)
+## Second phase of 18F work (XX - July 2022)
 
-18F identified a first slice of work, focused on budget planning and management, that would allow us to tackle several key user pain points, de-risk a major technical hurdle, and provide us a solid foundation for subsequent development work.
+18F identified a first slice of work, focused on budget planning and management, that would allow us to tackle several key user pain points, de-risk a major technical hurdle, and provide us a solid foundation for subsequent development work. 
+
+[Here is the team's project plan.](https://app.mural.co/t/gsa6/m/gsa6/1643212348332/9a72f349527500a01af4c9d0c51849d9facdea69?sender=erinstrenio1697)
 
 There have been several work streams within the build to buy phase of the project: 
-* Database migration work: Determine how to migrate data out of the vendor’s Oracle database on their AWS into an OPRE-owned environment, ideally ACF or HHS AWS.  Explore the use of AWS Database Migration Service with VPC Peering to migrate and set up ongoing data migration.
-* Infrastructure work
-* Product vision, research, and design work: Define the functionality that OPS will need to provide, as well as intended outcomes; break down the first slice of work to enable development to start; understand user needs and workflows to define requirements; prototype data models; and design wireframes to test hypotheses and refine requirements.
-* ATO work: Begin discussions with OPRE about starting the ATO process early; understand the OCIO intake process.
+* **Database migration work:** Determine how to migrate data out of the vendor’s Oracle database on their AWS into an OPRE-owned environment, ideally ACF or HHS AWS.  Explore the use of AWS Database Migration Service with VPC Peering to migrate and set up ongoing data migration.
+* **Infrastructure work**
+* **Product vision, research, and design work:** Define the functionality that OPS will need to provide, as well as intended outcomes; break down the first slice of work to enable development to start; understand user needs and workflows to define requirements; prototype data models; and design wireframes to test hypotheses and refine requirements.
+* **ATO work:** Begin discussions with OPRE about starting the ATO process early; understand the OCIO intake process.
 
 ### Then what? 
 In November 2021, 18F conducted a project audit in response to a new direction announced at the TTS level and, as a consequence, this project’s end date was moved up from Nov 2022 to July 2022. The team regrouped and decided to recommend that we pivot from building to focus on vendor acquisition so that we could leave our partners in the best position possible to continue the work without us.  The partner agreed.
