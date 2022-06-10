@@ -31,7 +31,7 @@ OPRE started working with 18F in March 2021 to assess the sustainability of MAPS
 
 In addition, 18F recommended that OPRE design the new system with extensive user input and following modern development practices that promote sustainability and modularity. 18F also recommended that OPRE use an assisted acquisition to source an agile vendor, and develop or acquire product and technical leadership on the government side to oversee the vendor’s work. 
 
-###Then what? 
+### Then what? 
 OPRE asked 18F to stay on to implement those recommendations.
 
 ## Second phase of 18F work
