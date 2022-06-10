@@ -1,6 +1,6 @@
 [From the OPS product brief](https://docs.google.com/document/d/1e5h2M7n2fDhxjawVAlvXgGQypVLnaMKu0-Z42m5sUYg/edit#heading=h.jws2j3mrcwdz) - is there more from this doc we want to include?
 
-## Vision 
+## Vision statement
 
 ### What will OPS do?
 OPS (OPRE’s Portfolio management System) will empower managers and staff with the visibility they need into OPRE’s research, evaluation, and data activities, as well as streamline budget and administrative tasks. 
@@ -16,6 +16,9 @@ As we design and build OPS, we will seek to have the following impact:
 ## Roadmap
 
 ### What approach will we take?
+
+[Here is a roadmap/storyboard visual in Mural.](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
+
 Our first priority is to deprecate MAPS in the next 1-2 years to avoid having redundant systems and to minimize the need for staff to go back and forth between multiple systems. This means that we will generally prioritize replacing and improving existing MAPS functionality expeditiously (e.g., managing contracts, invoices, and CANs) before investing in brand new capabilities (e.g., improved automation, project catalog, staff planning, etc), though we will build in a way that allows us to iterate towards our desired state. MAPS will not go away until OPS is ready to use.
 
 We will build OPS with extensive input from our users to help us prioritize, design, test, and improve our solutions to meet their needs.  We will build iteratively, which means that, rather than specifying all the requirements and timelines up front when we know the least about the product, we start with the highest priority features on the list, learn and get feedback as we go, and refine our designs and adjust our plans in response. This helps ensure that OPRE gets a system that truly meets our needs and is user friendly.
