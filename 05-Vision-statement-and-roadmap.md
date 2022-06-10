@@ -15,9 +15,11 @@ As we design and build OPS, we will seek to have the following impact:
 
 ## Roadmap
 
-### What approach will we take?
+### Visual diagram of roadmap/storyboard
 
-[Here is a roadmap/storyboard visual in Mural.](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
+
+### What approach will we take?
 
 Our first priority is to deprecate MAPS in the next 1-2 years to avoid having redundant systems and to minimize the need for staff to go back and forth between multiple systems. This means that we will generally prioritize replacing and improving existing MAPS functionality expeditiously (e.g., managing contracts, invoices, and CANs) before investing in brand new capabilities (e.g., improved automation, project catalog, staff planning, etc), though we will build in a way that allows us to iterate towards our desired state. MAPS will not go away until OPS is ready to use.
 
