@@ -11,7 +11,7 @@ MAPS (Management and Accounting of Projects System) is a back-office web applica
 
 It is not a system of record, but rather consolidates all this information into one place to streamline procurement and budgetary activities.
 
-### Shelia explaining MAPS
+### Video: MAPS explained
 https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7
 
 ### What is OPS?
