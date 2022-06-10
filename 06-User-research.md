@@ -59,13 +59,9 @@ The goal of round 2 research (not yet conducted) would be to:
 
 ## CAN wireframes
 
-[Figma file](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) with screens for “View a CAN”
-[Clickable prototype](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
-[Draft user research plan](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit?pli=1#heading=h.i1qdr162pygc) for the next round of research on “View a CAN”
-WIP [Annotated screens](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638) for “View a CAN”
-
-## “View a Common Accounting Number (CAN)” wireframes
-[PDF](https://drive.google.com/drive/u/0/folders/1jslY6qlekE2M7uGH-2gfi7efg04E_r5G) or [Figma](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&starting-point-node-id=1377%3A9247)?
+* ["View a CAN" screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
+* ["View a CAN" annotated screens - work in progress (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
+* [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
 
 ## More resources & documentation
 Anything else to include?
