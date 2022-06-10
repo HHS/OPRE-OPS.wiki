@@ -1,16 +1,18 @@
 ## Who is 18F?
 18F is an office within the General Services Administration (GSA) that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. We’re a team of engineers, product managers, designers, and acquisition specialists. 
 
-### Why did OPRE bring the 18F team in? 
+## Why did OPRE bring the 18F team in? 
 OPRE started working with 18F in March 2021 to assess the sustainability of MAPS (a 12-year-old system) from a technical, security, usability, and cost perspective and get advice on what OPRE should do with the system moving forward. 
 
-### What did 18F recommend? 
+## What did 18F recommend overall? 
 18F recommended that OPRE rebuild rather than improve upon MAPS. 18F assisted OPRE in getting a vendor to build and maintain the system and maintain it long-term. During this phase of work, 18F learned that OPRE had several other tasks that they wanted to be able to do more easily that had to do with managing their research projects and staff. Together, we aligned on an expanded vision for the new system, which they have named OPRE’s Research Portfolio management System (OPS). 
 
 ## First phase of 18F work
 
 ### What did 18F find? 
-18F found that MAPS is not very easy to use or easy to change/adapt. More specifically:
+18F found that MAPS is not very easy to use or easy to change/adapt. 
+
+[Read the final report here](https://docs.google.com/document/d/1d2jNvkGo7pvSEiGQqEaWirSvESbmuoQYwQ7vTmTHSR8/edit) (add PDF link?) for more details, but in summary:
 
 **Product and usability:**
 * MAPS is a significant improvement over the paper-based processes OPRE used previously, so it serves worthwhile value.
