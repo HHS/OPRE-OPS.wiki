@@ -26,14 +26,18 @@ Add to this section?
 ## OPS user personas
 [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105) or download PDF here?
 
-## MAPS user research
+## MAPS research
 
-[MAPS User Feedback by Module (spreadsheet)](https://docs.google.com/spreadsheets/d/1Xt0TiUl_ucpt_BWPzyP5B69HcV1zH4QVXXoifME6VZQ/edit#gid=0)
+[MAPS user feedback by module (spreadsheet)](https://docs.google.com/spreadsheets/d/1Xt0TiUl_ucpt_BWPzyP5B69HcV1zH4QVXXoifME6VZQ/edit#gid=0)
 Notes from user interviews, categorized by the module they are relevant for.  Use this when implementing an OPS module to easily find current user pain points and desires.
 
 [MAPS user research notes](https://docs.google.com/document/d/1Zh68NMirQBvmZNvszfoHxYHGngH6IhqjBofErJcqNSA/edit#heading=h.jdmyx6uqq21n): Raw notes from across all user research activities.  Source for “user feedback by module.”
 
-## Common Accounting Number (CAN)
+[Contracts module](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326)
+(Note: not sure where to put this one)
+Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS. Here is a summary of research on contracts and budget lines, current state, and implementation plans for OPS, including user stories and decisions about implementation.
+
+## Common Accounting Number (CAN) research
 
 [CANs module (last updated Jan 2022)](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
 Summary of research on CANs, current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
