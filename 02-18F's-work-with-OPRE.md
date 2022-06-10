@@ -47,10 +47,10 @@ There have been several work streams within the build to buy phase of the projec
 ### Then what? 
 In November 2021, 18F conducted a project audit in response to a new direction announced at the TTS level and, as a consequence, this project’s end date was moved up from Nov 2022 to July 2022. The team regrouped and decided to recommend that we pivot from building to focus on vendor acquisition so that we could leave our partners in the best position possible to continue the work without us.  The partner agreed.
 
-## Acquisition phase of 18F work
+### Acquisition phase
 18F moved up the acquisition timeline and focused first and foremost on ensuring we left OPRE with a well-qualified vendor who is set up for success and who OPRE is empowered to manage.
 
-### What are the key deliverables? 
+### What were the key deliverables? 
 
 **OPS procurement:** Ensure OPRE has a well-qualified vendor to build OPS, the vendor is set up for success, OPRE is empowered to manage them, and OPRE can keep the lights on with MAPS
 * OPS RFQ, vendor evaluation and selection, post-award management
@@ -68,9 +68,9 @@ In November 2021, 18F conducted a project audit in response to a new direction a
 * Database: Documentation for test migration of dev DB
 * Infra: CD pipeline for deployment to staging on cloud.gov
 
-## Goals & Impact
+## Goals and impact
 
-OPRE’s top 3 goals (as described in the partner kickoff):
+OPRE’s top 3 goals (as described in the kickoff meeting):
 * Increase capability for OPRE to own the product, avoid vendor lock-in, and effectively select and manage a quality vendor
 * Have a system that will be easier to modify and maintain as needs change and won’t be reliant on a single point of failure
 * Have a system that will make it easier for the team to do their jobs, with a simpler interface, flexible and streamlined processes, and more automation
