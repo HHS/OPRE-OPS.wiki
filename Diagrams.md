@@ -1,0 +1,16 @@
+## OPS relationship diagrams
+[Mural link] (https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?wid=0-1632506574370)
+How research topics, projects, agreements, budget lines, and CANs should relate to each other moving forward.  
+
+## Mapping MAPS
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) or download PDF here?
+
+## Tour of MAPS
+
+
+## Lifecycle of a contract
+
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1626978306340/7b440640a5a2244ef06ac28f34f0347df76d2e67?sender=ninamak9326)
+
+This is a user journey map of the different people involved and the steps they take to go from idea to awarded contract to close, along with the associated budget information that is important to track. This represents the bulk of administrative work that OPS is intended to streamline and includes the systems and tools OPRE currently uses and sentiments about the process.
+
