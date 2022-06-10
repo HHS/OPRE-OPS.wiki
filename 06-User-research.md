@@ -7,10 +7,10 @@
 * System owner 
 * Project team members 
 
-## User needs
+## What are their user needs?
 Add to this section?
 
-## User pain points
+## What are their pain points?
 Add to this section?
 
 ## OPS use cases 
@@ -23,7 +23,7 @@ Add to this section?
 * Allocate invoices to CLINs
 * Run reports on budget by CAN 
 
-## User personas
+## OPS user personas
 [See mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105) or download PDF here?
 
 ## Mapping MAPS
