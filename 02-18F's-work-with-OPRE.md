@@ -10,7 +10,7 @@ OPRE started working with 18F in March 2021 to assess the sustainability of MAPS
 ## First phase of 18F work (March 2021 - May 2021)
 
 ### What did 18F find? 
-18F found that MAPS is not very easy to use or easy to change/adapt. [Read their technical evaluation](https://docs.google.com/document/d/1d2jNvkGo7pvSEiGQqEaWirSvESbmuoQYwQ7vTmTHSR8/edit) (add PDF link?) of the legacy MAPS system for more details. Below is a summary:
+18F found that MAPS is not very easy to use, change, or adapt. [See their preliminary findings](https://drive.google.com/file/d/1Azm_CvqgLZxyyy8CzW7NhXdkujOVhiwe/view) (April 2021) and [technical evaluation of MAPS](https://docs.google.com/document/d/1d2jNvkGo7pvSEiGQqEaWirSvESbmuoQYwQ7vTmTHSR8/edit) (May 2021) for more details. Below is a summary.
 
 **Product and usability:**
 * MAPS is a significant improvement over the paper-based processes OPRE used previously, so it serves worthwhile value.
@@ -38,7 +38,7 @@ OPRE asked 18F to stay on to implement those recommendations.
 
 18F identified a first slice of work, focused on budget planning and management, that would allow us to tackle several key user pain points, de-risk a major technical hurdle, and provide us a solid foundation for subsequent development work. 
 
-[Here is the team's project plan.](https://app.mural.co/t/gsa6/m/gsa6/1643212348332/9a72f349527500a01af4c9d0c51849d9facdea69?sender=erinstrenio1697)
+[See the team's project plan.](https://app.mural.co/t/gsa6/m/gsa6/1643212348332/9a72f349527500a01af4c9d0c51849d9facdea69?sender=erinstrenio1697)
 
 There have been several work streams within the build to buy phase of the project: 
 * **Database migration work:** Determine how to migrate data out of the vendor’s Oracle database on their AWS into an OPRE-owned environment, ideally ACF or HHS AWS.  Explore the use of AWS Database Migration Service with VPC Peering to migrate and set up ongoing data migration.
