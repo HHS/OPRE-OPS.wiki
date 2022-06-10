@@ -34,7 +34,7 @@ Add to this section?
 
 This is a user journey map of the different people involved and the steps they take to go from idea to awarded contract to close, along with the associated budget information that is important to track. This represents the bulk of administrative work that OPS is intended to streamline and includes the systems and tools OPRE currently uses and sentiments about the process.
 
-## Research: View a CAN
+## Research: View a CAN in OPS
 
 * [Round 1: Research plan and synthesized learnings](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#)
 * [Round 1: Research raw notes](https://docs.google.com/document/d/1hJSYih_HGx_Lcwfn0BC7UnsqgKFed1uql1BEHu8KfM4/edit#heading=h.wo8zsoezp7p3)
@@ -59,8 +59,8 @@ The goal of round 2 research (not yet conducted) would be to:
 
 ## CAN wireframes
 
-* ["View a CAN" screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
-* ["View a CAN" annotated screens - work in progress (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
+* [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
+* [Annotated screens - work in progress (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
 * [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
 
 ## More resources & documentation
