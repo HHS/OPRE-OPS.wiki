@@ -1,4 +1,4 @@
-## Users
+## Who are our users?
 * Project officers: both CORS and non-CORS/contractors 
 * Team leaders
 * Division directors 
@@ -7,11 +7,11 @@
 * System owner 
 * Project team members 
 
-## OPS user personas
-See Mural link (or download PDF here?)
+## User needs
+Add to this section?
 
-## OPS user needs & pain points
-Add to this section
+## User pain points
+Add to this section?
 
 ## Use cases 
 * See projects I’m assigned to 
@@ -23,18 +23,18 @@ Add to this section
 * Allocate invoices to CLINs
 * Run reports on budget by CAN 
 
+## User personas
+[See mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105)(or download PDF here?)
+
 ## Mapping MAPS
-[Mural](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) or download PDF here?
+[See Mural link](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) or download PDF here?
 
 ## “View a Common Accounting Number (CAN)” research plan
-[do we want to include this?](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit?pli=1#heading=h.i1qdr162pygc)
+[Copy this into its own page?](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit?pli=1#heading=h.i1qdr162pygc)
 
 ## “View a Common Accounting Number (CAN)” wireframes
-[PDF](https://drive.google.com/drive/u/0/folders/1jslY6qlekE2M7uGH-2gfi7efg04E_r5G)
-
-## Research participant recruitment approach
-Add to this?
+[PDF](https://drive.google.com/drive/u/0/folders/1jslY6qlekE2M7uGH-2gfi7efg04E_r5G) or [Figma](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&starting-point-node-id=1377%3A9247)?
 
 ## More resources & documentation
-More to include?
+Anything else to include?
 
