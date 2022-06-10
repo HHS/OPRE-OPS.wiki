@@ -33,12 +33,12 @@ Notes from user interviews, categorized by the module they are relevant for.  Us
 
 [MAPS user research notes](https://docs.google.com/document/d/1Zh68NMirQBvmZNvszfoHxYHGngH6IhqjBofErJcqNSA/edit#heading=h.jdmyx6uqq21n): Raw notes from across all user research activities.  Source for “user feedback by module.”
 
-## Background: Common Accounting Number (CAN)
+## Common Accounting Number (CAN)
 
 [CANs module (last updated Jan 2022)](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
 Summary of research on CANs, current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
 
-## Research: How users might view a CAN in OPS
+### Research: How users might view a CAN in OPS
 
 * [Round 1: Research plan and synthesized learnings](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#)
 * [Round 1: Research raw notes](https://docs.google.com/document/d/1hJSYih_HGx_Lcwfn0BC7UnsqgKFed1uql1BEHu8KfM4/edit#heading=h.wo8zsoezp7p3)
@@ -60,7 +60,7 @@ The goal of round 2 research (not yet conducted) would be to:
 * Identify potential changes to our current designs
 * Distinguish what information should be available on the main view vs. accessible via download, links, etc.
 
-## CAN wireframes
+### CAN wireframes
 
 * [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
 * [Annotated screens - work in progress (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
