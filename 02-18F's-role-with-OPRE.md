@@ -1,5 +1,5 @@
 ## Who is 18F?
-18F is an office within the General Services Administration (GSA) that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. We’re a team of federal government employees — engineers, product managers, designers, and acquisition specialists.
+18F is an office within the General Services Administration (GSA) that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. We’re a team of engineers, product managers, designers, and acquisition specialists. 
 
 ## Why did OPRE bring the 18F team in? 
 OPRE started working with 18F in March 2021 to assess the sustainability of MAPS (a 12-year-old system) from a technical, security, usability, and cost perspective and get advice on what OPRE should do with the system moving forward. 
