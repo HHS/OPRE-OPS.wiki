@@ -67,26 +67,3 @@ In November 2021, 18F conducted a project audit in response to a new direction a
 * Prototyping: wireframes, mockups, data models, user testing
 * Database: Documentation for test migration of dev DB
 * Infra: CD pipeline for deployment to staging on cloud.gov
-
-## Goals and impact
-
-OPRE’s top 3 goals (as described in the kickoff meeting):
-* Increase capability for OPRE to own the product, avoid vendor lock-in, and effectively select and manage a quality vendor
-* Have a system that will be easier to modify and maintain as needs change and won’t be reliant on a single point of failure
-* Have a system that will make it easier for the team to do their jobs, with a simpler interface, flexible and streamlined processes, and more automation
-
-The project impact that 18F identified as hoping to have: 
-
-**Evidence-based, user-responsive decision making and prioritization**
-* Partner conducts design research and makes product or service decisions based on their findings
-* Helped partner be strategic about spending money by understanding what they really need
-
-**Sustainable systems**
-* Code is better and easier to maintain
-* Time or cost to make regular changes is reduced
-
-**Agile contracts**
-* Reduced vendor lock-in (e.g., agile contracting, shorter periods of performance)
-* Vendor or in-house team (inc gov’t product owner) is in place to support product long term
-* Partner is more confident in their ability to manage work than at the beginning of the project and decisions can be made independently of vendors
-
