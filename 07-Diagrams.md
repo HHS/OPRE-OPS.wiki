@@ -1,8 +1,10 @@
-## Mapping MAPS
-[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) 
-
 ## Tour of MAPS
 [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697) 
+A walkthrough of the user interface for the MAPS legacy system.
+
+## Mapping MAPS
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697) 
+A breakdown of MAP functionality based on user feedback along with ideas for a replacement system.
 
 ## Lifecycle of a contract
 [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1626978306340/7b440640a5a2244ef06ac28f34f0347df76d2e67?sender=ninamak9326)
