@@ -34,7 +34,7 @@ In addition, 18F recommended that OPRE design the new system with extensive user
 ### Then what? 
 OPRE asked 18F to stay on to implement those recommendations.
 
-## Second phase of 18F work (XX - July 2022)
+## Second phase of 18F work (June 2021 - November 2021)
 
 18F identified a first slice of work, focused on budget planning and management, that would allow us to tackle several key user pain points, de-risk a major technical hurdle, and provide us a solid foundation for subsequent development work. 
 
@@ -49,7 +49,7 @@ There have been several work streams within the build to buy phase of the projec
 ### Then what? 
 In November 2021, 18F conducted a project audit in response to a new direction announced at the TTS level and, as a consequence, this project’s end date was moved up from Nov 2022 to July 2022. The team regrouped and decided to recommend that we pivot from building to focus on vendor acquisition so that we could leave our partners in the best position possible to continue the work without us.  The partner agreed.
 
-### Acquisition phase
+## Acquisition phase of work (November 2021 - July 2022)
 18F moved up the acquisition timeline and focused first and foremost on ensuring we left OPRE with a well-qualified vendor who is set up for success and who OPRE is empowered to manage.
 
 ### What were the key deliverables? 
