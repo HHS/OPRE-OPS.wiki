@@ -1,3 +1,5 @@
+**Could possibly break up this section into multiple sections
+
 ## Who are OPS users?
 * Project officers: both CORS and non-CORS/contractors 
 * Team leaders
@@ -8,10 +10,10 @@
 * Project team members 
 
 ## What are their needs?
-Add to this section?
+Add to this section
 
 ## What are their pain points?
-Add to this section?
+Add to this section
 
 ## OPS use cases 
 * See projects I’m assigned to 
