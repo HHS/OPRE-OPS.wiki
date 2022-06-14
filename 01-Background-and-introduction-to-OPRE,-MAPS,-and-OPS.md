@@ -14,8 +14,11 @@ It is not a system of record, but rather consolidates all this information into 
 ### Video: MAPS explained
 https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7
 
+OPRE Product Owner Sheila Celentano explains MAPS (45 minutes). 
+
 ### Diagram: Tour of MAPS
-[Mural PDF goes here?](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697)
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697)
+
 This is an overview of MAPS with screenshots of the system.
 
 ### What is OPS?
