@@ -10,7 +10,7 @@ OPRE started working with 18F in March 2021 to assess the sustainability of MAPS
 ## First phase of 18F work (March 2021 - May 2021)
 
 ### What did 18F find? 
-18F found that MAPS is not very easy to use, change, or adapt. [See their preliminary findings](https://drive.google.com/file/d/1Azm_CvqgLZxyyy8CzW7NhXdkujOVhiwe/view) (April 2021) and [technical evaluation of MAPS](https://docs.google.com/document/d/1d2jNvkGo7pvSEiGQqEaWirSvESbmuoQYwQ7vTmTHSR8/edit) (May 2021) for more details. Below is a summary.
+18F found that MAPS is not very easy to use, change, or adapt. [See the 18F team's preliminary findings](https://drive.google.com/file/d/1Azm_CvqgLZxyyy8CzW7NhXdkujOVhiwe/view) (April 2021) and [their technical evaluation of MAPS](https://docs.google.com/document/d/1d2jNvkGo7pvSEiGQqEaWirSvESbmuoQYwQ7vTmTHSR8/edit) (May 2021) for more details. Below is a summary.
 
 **Product and usability:**
 * MAPS is a significant improvement over the paper-based processes OPRE used previously, so it serves worthwhile value.
