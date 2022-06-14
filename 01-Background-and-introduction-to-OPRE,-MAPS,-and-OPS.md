@@ -12,9 +12,7 @@ MAPS (Management and Accounting of Projects System) is a back-office web applica
 It is not a system of record, but rather consolidates all this information into one place to streamline procurement and budgetary activities.
 
 ### Video: MAPS explained
-https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7
-
-OPRE Product Owner Sheila Celentano explains MAPS (45 minutes). 
+[OPRE Product Owner Sheila Celentano explains MAPS (45 minutes)](https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7)
 
 ### Diagram: Tour of MAPS
 [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697)
