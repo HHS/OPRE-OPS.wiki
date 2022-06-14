@@ -1,1 +1,1 @@
-Do we want to include [this Mural here?](https://app.mural.co/t/gsa6/m/gsa6/1649690950088/9bd00cd081d30d3c85b888c73a30b00742a4fef5?sender=erinstrenio1697)
+Living doc of roles and responsibilities to add here
