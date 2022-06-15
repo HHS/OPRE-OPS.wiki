@@ -1,5 +1,3 @@
-**Could possibly break up this section into multiple sections
-
 ## Who are OPS users?
 * Project officers: both CORS and non-CORS/contractors 
 * Team leaders
