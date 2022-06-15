@@ -9,6 +9,9 @@
 * System owner 
 * Project team members 
 
+## User personas
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105) or download PDF here?
+
 ## Use cases 
 * See projects I’m assigned to 
 * View contracts 
@@ -18,9 +21,6 @@
 * Run reports on budget by CAN
 * Allocate invoices to CLINs
 * Run reports on budget by CAN 
-
-## User personas
-[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105) or download PDF here?
 
 ## User needs that OPS should solve
 
