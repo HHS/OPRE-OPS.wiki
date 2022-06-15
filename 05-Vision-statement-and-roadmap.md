@@ -1,5 +1,3 @@
-[From the OPS product brief](https://docs.google.com/document/d/1e5h2M7n2fDhxjawVAlvXgGQypVLnaMKu0-Z42m5sUYg/edit#heading=h.jws2j3mrcwdz) - is there more from this doc we want to include?
-
 ## Vision statement
 
 ### What will OPS do?
@@ -17,7 +15,7 @@ As we design and build OPS, we will seek to have the following impact:
 
 ### Visual diagram of roadmap/storyboard
 
-[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
+[Add Mural link](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
 
 ### What approach will we take?
 
@@ -74,3 +72,25 @@ New workflows and features to deliver on the broader vision of OPS could include
 * Better support for fees and shared cost allocation
 * Better support for Congressional reporting
 * Integrations with UFMS and other systems of record to pull data automatically
+
+## Milestones
+
+**Milestone 0: Prep & Set Up**
+
+Set up team processes; document initial tech choices; document database migration options; determine ATO initiation timeline.
+
+**Milestone 0.5: Product Vision & Roadmap**
+
+Develop an initial vision for what problems a new system is expected to address and the impact it would have. Develop a roadmap that breaks down how we will build the new system.
+
+**Milestone 1: “Hello World”**
+
+Set up a prototyping environment using the tech stack and architecture decided on in Milestone 0.
+
+**Milestone 2: Database Migration Test**
+
+Test the database migration path decided on in Milestone 0.
+
+**Milestone 3: Display Dummy Data**
+
+Develop minimal data tables and dummy data to elicit feedback on the data model.
