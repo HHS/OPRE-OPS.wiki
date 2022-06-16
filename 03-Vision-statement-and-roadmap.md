@@ -1,23 +1,23 @@
-## Vision statement
+# Vision statement
 
-### What will OPS do?
+## What will OPS do?
 OPS (OPRE’s Portfolio management System) will empower managers and staff with the visibility they need into OPRE’s research, evaluation, and data activities, as well as streamline budget and administrative tasks. 
 
 With this system, it will be easy for OPRE to plan and manage projects so they can spend less time managing the work and more time building evidence to improve the lives of children and families.
 
-### How will we know we made things better?
+## How will we know we made things better?
 As we design and build OPS, we will seek to have the following impact:
 * OPRE has a single source of truth about projects that has relevant, accurate data that any staff can easily access
 * Budget and administrative tasks can be completed quickly, easily, and independently
 * The system can be updated and modified more efficiently and with less risk.
 
-## Roadmap
+# Roadmap
 
-### Visual diagram of roadmap/storyboard
+## Diagram of roadmap/storyboard
 
-[Add Mural link](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
+[Diagram of roadmap/storyboard (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
 
-### What approach will we take?
+## What approach will we take?
 
 Our first priority is to deprecate MAPS in the next 1-2 years to avoid having redundant systems and to minimize the need for staff to go back and forth between multiple systems. This means that we will generally prioritize replacing and improving existing MAPS functionality expeditiously (e.g., managing contracts, invoices, and CANs) before investing in brand new capabilities (e.g., improved automation, project catalog, staff planning, etc), though we will build in a way that allows us to iterate towards our desired state. MAPS will not go away until OPS is ready to use.
 
@@ -25,7 +25,7 @@ We will build OPS with extensive input from our users to help us prioritize, des
 
 From a technical point of view, we will build OPS with an emphasis on sustainability, maintainability, security, and compliance.  We will emphasize sustainability by building our in-house product ownership and technical oversight capacity.  We will try new approaches for vendor solicitation, evaluation, and oversight to help us maintain a high-quality system over time.  We will embrace security best practices to safeguard the data security of the new OPS system.  And we will partner with OCIO on a more agile compliance process. 
 
-### What will we do first?
+## What will we do first?
 
 Broadly speaking, we will begin building OPS by focusing first on budget management.  More specifically, we will focus on enabling a basic end-to-end workflow that includes creating a project, entering a budget, executing a contract, invoicing, and tracking total spending against budget. 
 
@@ -53,7 +53,7 @@ Security and compliance work includes:
 * Implementing modern best practices for information security, including a zero trust security approach and automated security scanning for vulnerabilities
 * Working with ACF OCIO in a collaborative way to achieve ATO, building on OCIO’s exploration of Agile best practices  
 
-### What will we do next?
+## What will we do next?
 Once our basic workflow is in place, we will need to balance time spent improving this workflow against building additional workflows.  
 
 Improvements to the basic workflow could include things like:
@@ -73,7 +73,7 @@ New workflows and features to deliver on the broader vision of OPS could include
 * Better support for Congressional reporting
 * Integrations with UFMS and other systems of record to pull data automatically
 
-## Milestones
+# Milestones
 
 **Milestone 0: Prep & Set Up**
 
