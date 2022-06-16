@@ -8,11 +8,9 @@
 
 [MAPS legacy codebase repo:](https://github.com/HHS/MAPS-app) An archive of MAPS code for reference
 
-[Database diagram](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=uee0b76a5e5c1c923aa967430)
+[Entity Relationship (ER) Diagram of MAPS database](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=uee0b76a5e5c1c923aa967430)
 
-**Add zip of the Data and Schema/Schema folder
-
-** Add Entity Relationship (ER) Diagrams
+[Map of the MAPS database](https://docs.google.com/spreadsheets/d/1WtYMTCozmxD5HDbfLK5PiQXPBsZTdWwBRuH4xn13KV0/)
 
 ## Architectural and technical decisions
 
