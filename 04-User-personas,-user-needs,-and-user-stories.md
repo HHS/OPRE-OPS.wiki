@@ -7,8 +7,28 @@
 * System owner 
 * Project team members 
 
-## User personas
-[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce8345?sender=qituwraanderson9105) - will download PDF 
+[See user personas](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce834)
+
+## User needs
+
+* Administer contracts pre-award and post-award including the solicitation process, documenting and tracking procurement actions, entering, authorizing, and reviewing invoices
+* Manage the budget including tracking annual spend, modifying the budget to support new projects or projects over budget, seeing what funds we’re expecting, tracking budget at a granular level, and completing an all budget report for the fiscal year
+* Manage permission/access (add people to a project, change a person’s role)
+* Distinguish budget lines for government reporting
+* Cover the contract management lifecycle
+* Receive automated alerts and notifications to update milestones
+* Receive automated emails for approval actions to avoid all the back and forth handoffs between different people
+
+## User pain points
+* The MAPS system isn't intuitive
+* The UI is confusing and cluttered
+* The milestone workflow isn't aligned with their needs
+* The dashboard isn't useful
+* The project list is difficult to navigate ("I can’t see or access what I need")
+* Reports and grids list doesn't give them what they need
+* They need Excel workarounds ("I either can’t see or add everything I need in the system")
+* Managing permissions is difficult
+* "It’s hard to know if the information in the system is up to date"
 
 ## Use cases 
 * See projects I’m assigned to 
@@ -20,7 +40,7 @@
 * Allocate invoices to CLINs
 * Run reports on budget by CAN 
 
-## User needs that OPS should solve
+## What OPS should improve
 
 ### User roles & permissions
 
