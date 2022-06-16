@@ -1,4 +1,4 @@
-## What are CANs and why do they matter?
+# What are CANs and why do they matter?
 
 OPRE needs to know about, track, and manage all the money that is available to them and that they are responsible for.  They need to ensure that they have "spent" (obligated) all the money they are responsible for.
 
@@ -7,19 +7,19 @@ The Common Accounting Number, or CAN, is how OPRE knows what money is available 
 [CANs module (spreadsheet):](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
 This is a summary of research on CANs, the current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
 
-## What's the relationship between CANs, projects, contracts, and budget lines?
+# What's the relationship between CANs, projects, contracts, and budget lines?
 
 [Relationship diagram (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?sender=ninamak9326)
 
 [OPS Contracts module (Mural):](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326) Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
 
-## CAN wireframes
+# CAN wireframes
 
 * [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
 * [Annotated screens (Mural) - WIP](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
 * [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
 
-## User research on CANs
+# User research on CANs
 
 * [Round 1: Research plan and synthesized learnings](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#) 
 * [Round 2: Research plan](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit)
