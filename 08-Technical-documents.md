@@ -1,10 +1,10 @@
-## OPS prototype
+# OPS prototype
 
 [OPS codebase repo:](https://github.com/HHS/OPRE-OPS#readme) a prototype in Python and Django
  
 [Docs folder in OPS prototype codebase repo:](https://github.com/HHS/OPRE-OPS/tree/main/docs) engineering practices and guides
 
-## MAPS legacy system
+# MAPS legacy system
 
 [MAPS legacy codebase repo:](https://github.com/HHS/MAPS-app) An archive of MAPS Java code for reference
 
@@ -16,8 +16,7 @@
 
 [Data dictionary:](https://docs.google.com/spreadsheets/d/1WtYMTCozmxD5HDbfLK5PiQXPBsZTdWwBRuH4xn13KV0/) Definitions and context for terms used in the database. One tab for each table in the database. (88 tabs!) Still WIP.
 
-
-## Architectural and technical decisions
+# Architectural and technical decisions
 
 OPRE has made some initial architectural and technical decisions for the new OPS tool:
 * The new tool will be hosted in an OPRE-owned [cloud.gov](https://cloud.gov/) organization
