@@ -1,4 +1,4 @@
-## Information availability
+# Information availability
 
 ### Current state of MAPS
 
@@ -12,7 +12,7 @@ OPRE staff, meanwhile, have to remember to update their project information in m
 
 Management and research staff need information about the projects that are being worked on across OPRE, including the research description, topic(s), population(s), method(s), etc, and the amount being spent so that they can plan their research activities, report on those activities, and make cross-project connections.
 
-## Agreements & invoicing
+# Agreements & invoicing
 
 ### Current state of MAPS
 
@@ -26,7 +26,7 @@ The Budget Team, meanwhile, has to do a lot of manual work to keep external syst
 
 Project Leads, CORs, and Federal Project Officers need to plan and execute agreements (contracts, grants, etc) and authorize invoice payments so that they can secure research-related services.
 
-## Fees & shared costs
+# Fees & shared costs
 
 ### Current state of MAPS
 
@@ -42,7 +42,7 @@ Shared costs and fees are not displayed in all the places a Project Lead needs, 
 
 The Budget Team needs to allocate fees and shared costs so that these can be accounted for in budgets.
 
-## Real-time budget data
+# Real-time budget data
 
 ### Current state of MAPS
 
@@ -58,7 +58,7 @@ Statuses are not tracked as granularly as needed, making it difficult to get an 
 
 Project Leads, Team Leaders, Division Directors, and the Office of the Director need to see how much money is available and how much has been spent so that they can plan and manage their budgets to ensure they neither overspend nor underspend.
 
-## Workforce planning
+# Workforce planning
 
 ### Current state of MAPS
 
@@ -70,7 +70,7 @@ It is difficult to run analytics using these manually compiled spreadsheets; it 
 
 Managers need to see which staff are allocated to which projects and in which capacities so that they can manage staff workloads and plan for future project staffing.
 
-## Intuitive & user-friendly
+# Intuitive & user-friendly
 
 ### Current state of MAPS
 
@@ -84,7 +84,7 @@ This leaves staff less time for mission work, and the Budget Team with less time
 
 Staff in general need the system to be intuitive to use so that they can easily get the information they need and get through their tasks quickly without needing to read a lot of help documents or reach out for assistance. 
 
-## Flexible & adaptable
+# Flexible & adaptable
 
 ### Current state of MAPS
 
