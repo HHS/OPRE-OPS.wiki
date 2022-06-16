@@ -12,6 +12,8 @@
 
 [Map of the MAPS database](https://docs.google.com/spreadsheets/d/1WtYMTCozmxD5HDbfLK5PiQXPBsZTdWwBRuH4xn13KV0/)
 
+[Data dictionary](https://docs.google.com/spreadsheets/d/1WtYMTCozmxD5HDbfLK5PiQXPBsZTdWwBRuH4xn13KV0/edit?usp=sharing)
+
 ## Architectural and technical decisions
 
 OPRE has made some initial architectural and technical decisions for the new OPS tool:
