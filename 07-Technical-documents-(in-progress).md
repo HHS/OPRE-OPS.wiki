@@ -8,12 +8,9 @@
 
 [MAPS legacy codebase repo:](https://github.com/HHS/MAPS-app) An archive of MAPS code for reference
 
-### Diagrams 
-
 [MAPS database diagram](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=uee0b76a5e5c1c923aa967430)
 
 [Data dictionary:](https://docs.google.com/spreadsheets/d/1WtYMTCozmxD5HDbfLK5PiQXPBsZTdWwBRuH4xn13KV0/) Definitions and context for terms used in the database. One tab for each table in the database. (88 tabs!) Still WIP.
-
 
 [Entity Relationship (ER) diagram](https://drive.google.com/drive/folders/1qpnaLrNm2r_PTqR72HJ1wGCyKEfjSVWD)
 
