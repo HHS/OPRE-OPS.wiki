@@ -38,8 +38,6 @@ OPRE asked 18F to stay on to implement those recommendations.
 
 18F identified a first slice of work, focused on budget planning and management, that would allow us to tackle several key user pain points, de-risk a major technical hurdle, and provide us a solid foundation for subsequent development work. 
 
-[See the team's project plan.](https://app.mural.co/t/gsa6/m/gsa6/1643212348332/9a72f349527500a01af4c9d0c51849d9facdea69?sender=erinstrenio1697)
-
 There have been several work streams within the build to buy phase of the project: 
 * **Database migration work:** Determine how to migrate data out of the vendor’s Oracle database on their AWS into an OPRE-owned environment, ideally ACF or HHS AWS.  Explore the use of AWS Database Migration Service with VPC Peering to migrate and set up ongoing data migration.
 * **Infrastructure work**
