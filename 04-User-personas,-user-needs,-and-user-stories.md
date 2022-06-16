@@ -19,6 +19,16 @@
 * Receive automated alerts and notifications to update milestones
 * Receive automated emails for approval actions to avoid all the back and forth handoffs between different people
 
+## Use cases 
+* See projects I’m assigned to 
+* View contracts 
+* View mods
+* Update mod milestones 
+* Input invoices 
+* Run reports on budget by CAN
+* Allocate invoices to CLINs
+* Run reports on budget by CAN 
+
 ## User pain points
 * The MAPS system isn't intuitive
 * The UI is confusing and cluttered
@@ -30,17 +40,7 @@
 * Managing permissions is difficult
 * "It’s hard to know if the information in the system is up to date"
 
-## Use cases 
-* See projects I’m assigned to 
-* View contracts 
-* View mods
-* Update mod milestones 
-* Input invoices 
-* Run reports on budget by CAN
-* Allocate invoices to CLINs
-* Run reports on budget by CAN 
-
-## What OPS should improve
+## What should OPS improve for users?
 
 ### User roles & permissions
 
