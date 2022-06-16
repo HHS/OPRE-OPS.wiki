@@ -2,14 +2,16 @@
 
 OPRE needs to know about, track, and manage all the money that is available to them and that they are responsible for.  They need to ensure that they have "spent" (obligated) all the money they are responsible for.
 
-A CAN (common accounting number) is how OPRE knows what money is available to them.  It is how a source of / authority for money is represented in HHS's official financial management system of record (UFMS).
+Common Accounting Number, or CAN, is how OPRE knows what money is available to them.  It is how a source of / authority for money is represented in HHS's official financial management system of record (UFMS).
 
 [CANs module:](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
-Complete synthesis of everything we know and have decided about CANs, including a summary of what CANs are, user stories, proposed data model, open questions
+This is a summary of research on CANs, the current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
 
 [Relationships between CANs, projects, contracts, budget lines, etc](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?sender=ninamak9326)
 
-## User research on CANS
+[OPS Contracts module:](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326) Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
+
+## User research on CANs
 
 * [Round 1: Research plan and synthesized learnings](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#)
 * [Round 1: Research raw notes](https://docs.google.com/document/d/1hJSYih_HGx_Lcwfn0BC7UnsqgKFed1uql1BEHu8KfM4/edit#heading=h.wo8zsoezp7p3)
@@ -31,6 +33,13 @@ The goal of round 2 research (not yet conducted) would be to:
 * Identify potential changes to our current designs
 * Distinguish what information should be available on the main view vs. accessible via download, links, etc.
 
+## Synthesized learnings from CAN research 
+
+[Synthesis of user testing](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#heading=h.3h0yfihlg5wy)
+
+**ADD TEXT HERE
+
+
 ## CAN wireframes
 
 * [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
@@ -39,31 +48,10 @@ The goal of round 2 research (not yet conducted) would be to:
 
 ## MAPS deep dives
 
-** STILL IN PROGRESS **
+** STILL IN PROGRESS / FIGURING OUT WHERE THIS SHOULD GO **
 
 [MAPS in a nutshell](https://app.mural.co/t/gsa6/m/gsa6/1618233506826/1cc55ed22828f8c8e780e34510c116570380ac6f?sender=erinstrenio1697)
 
 [MAPS inventory: Screenshots and notes about the system's functionality](https://app.mural.co/t/gsa6/m/gsa6/1619016578440/6a6f44966ee3600e2d3e6659cd1f5245940e10d7?sender=erinstrenio1697)
 
-[MAPS user feedback by module (spreadsheet)](https://docs.google.com/spreadsheets/d/1Xt0TiUl_ucpt_BWPzyP5B69HcV1zH4QVXXoifME6VZQ/edit#gid=0)
-
-## "Unicorn MIS" (Project Catalog) Interviews (Spring 2021)
-
-** NOT SURE WHICH DOCS GO HERE **
-
-
-[Contracts module](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326)
-(Note: not sure where to put this one)
-Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS. Here is a summary of research on contracts and budget lines, current state, and implementation plans for OPS, including user stories and decisions about implementation.
-
-[CANs wireframes - synthesis of user testing](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#heading=h.3h0yfihlg5wy)
-
-**ADD TEXT HERE
-
-
-**DOES THIS GO HERE?
-
-Raw notes of user feedback from interviews parsed by module they are relevant for.  Use this when implementing an OPS module to easily find current user pain points and desires. 
-
-** ADD THIS SUMMARY DOC HERE?
-Summary of research on CANs, current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
+[MAPS user feedback by module (spreadsheet):](https://docs.google.com/spreadsheets/d/1Xt0TiUl_ucpt_BWPzyP5B69HcV1zH4QVXXoifME6VZQ/edit#gid=0) Raw notes of user feedback from interviews parsed by module they are relevant for.  Use this when implementing an OPS module to easily find current user pain points and desires. 
