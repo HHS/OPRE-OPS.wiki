@@ -18,3 +18,6 @@ This is a user journey map of the different people involved and the steps they t
 
 This is how research topics, projects, agreements, budget lines, and CANs should relate to each other moving forward.  
 
+## Entity Relationship (ER) Diagrams
+** Add these
+
