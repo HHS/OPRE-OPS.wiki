@@ -7,7 +7,9 @@ Common Accounting Number, or CAN, is how OPRE knows what money is available to t
 [CANs module:](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
 This is a summary of research on CANs, the current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
 
-[Relationships between CANs, projects, contracts, budget lines, etc](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?sender=ninamak9326)
+## What's the relationship between CANs, projects, contracts, and budget lines?
+
+[Relationship diagram](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?sender=ninamak9326)
 
 [OPS Contracts module:](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326) Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
 
