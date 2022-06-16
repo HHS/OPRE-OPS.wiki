@@ -14,8 +14,6 @@
 
 ** Add Entity Relationship (ER) Diagrams
 
-Diagram of the database
-
 ## Architectural and technical decisions
 
 OPRE has made some initial architectural and technical decisions for the new OPS tool:
