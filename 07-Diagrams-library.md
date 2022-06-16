@@ -1,3 +1,5 @@
+A collection of all the diagrams included throughout the Wiki documentation.
+
 ## Tour of MAPS
 [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74) 
 
