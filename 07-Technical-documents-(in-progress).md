@@ -23,5 +23,5 @@ OPRE has made some initial architectural and technical decisions for the new OPS
 * The new tool will use a repository inside the HHS-owned GitHub organization for version control
 * The new tool will use an OPRE-owned S3 bucket for file storage
 * The new tool will use the HHS-owned CircleCI organization for continuous integration and continuous deployment
-* The new tool will use a modern, open-source database for all application data storage. Examples include, but are not limited to, PostgreSQL and MySQL, and a final choice will be made by OPRE and the vendor team
-* The new tool will be built using a modern, open-source web framework. Examples include, but are not limited to, Django or Ruby on Rails, and a final choice will be made by OPRE and the Contractor
+* The new tool will use a modern, open-source database for all application data storage. Examples include, but are not limited to, PostgreSQL and MySQL, and a final choice will be made by OPRE and the vendor team.
+* The new tool will be built using a modern, open-source web framework. Examples include, but are not limited to, Django or Ruby on Rails, and a final choice will be made by OPRE and the vendor team.
