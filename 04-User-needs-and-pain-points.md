@@ -7,7 +7,7 @@
 * System owner 
 * Project team members 
 
-## OPS user personas
+## User personas
 [Mural](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce834)
 
 ## User needs
