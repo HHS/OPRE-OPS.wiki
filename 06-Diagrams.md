@@ -19,5 +19,5 @@ This is a user journey map of the different people involved and the steps they t
 This is how research topics, projects, agreements, budget lines, and CANs should relate to each other moving forward.  
 
 ## Entity Relationship (ER) Diagrams
-** Add these
+[Original ER diagram](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=erinstrenio1697)
 
