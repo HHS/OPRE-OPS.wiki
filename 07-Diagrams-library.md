@@ -24,5 +24,6 @@ This is a user journey map of the different people involved and the steps they t
 This is how research topics, projects, agreements, budget lines, and CANs should relate to each other moving forward.  
 
 ## Entity Relationship (ER) Diagrams
-[Original ER diagram](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893)
+[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=uee0b76a5e5c1c923aa967430) 
 
+These diagrams show each database table and how it connects to its immediate neighbors. There are 88 tables; each table is on an 8×11 grid.
