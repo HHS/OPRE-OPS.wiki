@@ -11,5 +11,6 @@ An [analysis folder of the current database](https://drive.google.com/drive/fold
 ## MAPS legacy system
 
 [MAPS legacy codebase repo](https://github.com/HHS/MAPS-app) 
-Archive of MAPS code for reference.
+
+An archive of MAPS code for reference.
 
