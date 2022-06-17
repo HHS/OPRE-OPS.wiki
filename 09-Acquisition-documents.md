@@ -1,6 +1,6 @@
 Download all the relevant acquisition docs from this folder here:
 
-* [RFQ](https://github.com/HHS/OPRE-OPS/wiki/files/140D0422Q0267%20-%20OPS%20for%20OPRE%20v6%20-%20Amendment%200001%20(2).pdf)
+* [RFQ - Updated at Amendment 0001](https://github.com/HHS/OPRE-OPS/wiki/files/140D0422Q0267%20-%20OPS%20for%20OPRE%20v6%20-%20Amendment%200001%20(2).pdf)
 * [Answers to Vendor Questions](https://github.com/HHS/OPRE-OPS/wiki/files/Answers%20to%20Vendor%20Questions%20(Issued%20at%20Amendment%200001)%20(1).pdf)
 * [Attachment 1 – Statement of Objectives (SOO)](https://github.com/HHS/OPRE-OPS/wiki/files/Attachment%201%20-%20Statement%20of%20Objectives%20(03_25_2022)%20(1).pdf)
 * [Attachment 2 – Default Quality Assurance Surveillance Plan (QASP) Implementation Plan](https://github.com/HHS/OPRE-OPS/wiki/files/Attachment%202%20-%20Default%20Quality%20Assurance%20Surveillance%20Plan%20(QASP)%20Implementation%20Plan%20(03_25_2022)%20(1).pdf)
