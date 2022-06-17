@@ -4,12 +4,17 @@ OPRE needs to know about, track, and manage all the money that is available to t
 
 The Common Accounting Number, or CAN, is how OPRE knows what money is available to them.  It is how a source of / authority for money is represented in HHS's official financial management system of record (UFMS).
 
-[CANs module (spreadsheet):](https://docs.google.com/spreadsheets/d/15MpMpSZWMhqMTJJ2akFdtuJy6f6iVJJriSmQ4ERAQ7E/edit#gid=1780400632)
+## CANs module
+
+[CANs module (spreadsheet)](files/OPS%20CANs%20module.xlsx)
+
 This is a summary of research on CANs, the current state, and implementation plans for OPS, including user stories and hypothesized data model, prototypes and user testing, and resulting decisions about implementation.
 
 # What's the relationship between CANs, projects, contracts, and budget lines?
 
-[Relationship diagram (Mural)](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3?sender=ninamak9326)
+[Relationship diagram (PDF)](files/OPS%20relationship%20diagrams%20(Project%2C%20agreement%2C%20CAN%2C%20etc).pdf)
+
+This diagram shows the relationship between CANs, projects, contracts, budget lines, etc. One CAN will typically fund multiple agreements, which will usually have more than one budget line.
 
 [OPS Contracts module (Mural):](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326) Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
 
