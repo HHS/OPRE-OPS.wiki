@@ -16,9 +16,10 @@ It is not a system of record, but rather consolidates all this information into 
 [OPRE Product Owner Sheila Celentano explains MAPS (45 minutes)](https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7)
 
 ## Diagram: Tour of MAPS
-[Mural link](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697)
 
-This is an overview of MAPS with screenshots of the system.
+[Tour of MAPS (pdf)](files/Tour%20of%20MAPS.pdf) 
+
+This is an overview of MAPS with screenshots of the legacy system.
 
 # What is OPS?
 OPRE’s Research Portfolio management System (OPS) is the new system replacing MAPS.
