@@ -8,7 +8,7 @@ MAPS in a nutshell: MAPS users, their responsibilities, the work they do in MAPS
 
 [MAPS inventory (PDF)](files/MAPS%20Inventory.pdf)
 
-Screenshots and notes about the MAPS system's functionality
+Screenshots and notes about MAPS functionality
 
 ## MAPS user feedback by module
 
