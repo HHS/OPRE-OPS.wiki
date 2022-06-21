@@ -26,7 +26,7 @@ This is a user journey map of the different people involved and the steps they t
 
 ## OPS relationship diagrams
 
-[PDF](files/OPS%20relationship%20diagrams%20(Project%2C%20agreement%2C%20CAN%2C%20etc).pdf) / [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1631633871588/53a7b80180aa8f340f80adafc1a69868c72125a3) 
+[PDF](files/OPS%20relationship%20diagrams%20(Project%2C%20agreement%2C%20CAN%2C%20etc).pdf) / [Mural link](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=amymok9512) 
 
 This is how research topics, projects, agreements, budget lines, and CANs should relate to each other moving forward.  
 
