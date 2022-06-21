@@ -18,6 +18,7 @@
 * [OPS Roadmap _ Storyboard.pdf](files/OPS%20Roadmap%20_%20Storyboard.pdf)
 * [OPS View a CAN Annotated wireframes (April 2022).pdf](files/OPS%20View%20a%20CAN%20Annotated%20wireframes%20(April%202022).pdf)
 * [OPS relationship diagrams (Project, agreement, CAN, etc).pdf](files/OPS%20relationship%20diagrams%20(Project%2C%20agreement%2C%20CAN%2C%20etc).pdf)
+* [OPRE Personas Scratchpad.pdf](https://github.com/HHS/OPRE-OPS/files/8949886/OPRE.Personas.Scratchpad.pdf)
 * [OPS user research_ View a CAN (R1 Nov 2021) (1).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R1%20Nov%202021)%20(1).pdf)
 * [OPS user research_ View a CAN (R1 Nov 2021).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R1%20Nov%202021).pdf)
 * [OPS user research_ View a CAN (R2 April 2022).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R2%20April%202022).pdf)
