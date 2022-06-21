@@ -16,18 +16,20 @@ This is a summary of research on CANs, the current state, and implementation pla
 
 This diagram shows the relationship between CANs, projects, contracts, budget lines, etc. One CAN will typically fund multiple agreements, which will usually have more than one budget line.
 
-[OPS Contracts module (Mural):](https://app.mural.co/t/gsa6/m/gsa6/1634309614555/c892c4fd080f7356534a1e2ec7cddf672f853f6a?wid=0-1642961913527&sender=ninamak9326) Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
+[OPS contracts module (PDF)](files/OPS%20Contracts%20Module.pdf)
+
+Moving forward, OPRE would like for OPS to have a concept of a "project" and a concept of a "contract" different from how these are related in MAPS.  This module focuses on how split out workflows and optimize the workflow between budget management tasks and procurement-related (contracts) tasks.
 
 # CAN wireframes
 
 * [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
-* [Annotated screens (Mural) - WIP](https://app.mural.co/t/gsa6/m/gsa6/1651089048187/46902f123fe87d4ca831628a5136d5e5ed33bfb4?sender=julialindpaintner1638)
+* [Annotated wireframe screens (Mural) - WIP](files/OPS%20View%20a%20CAN%20Annotated%20wireframes%20(April%202022).pdf)
 * [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
 
 # User research on CANs
 
-* [Round 1: Research plan and synthesized learnings](https://docs.google.com/document/d/1O17q0vpaXihvoD92WaWv1WN8iToe_rL_KxWt-AarYfY/edit#) 
-* [Round 2: Research plan](https://docs.google.com/document/d/1RrPyT2OUeWQzbxtbGbzQFc4jKU5EEV0irCwRVreAdFY/edit)
+* [Round 1: Research plan and synthesized learnings](files/OPS%20user%20research_%20View%20a%20CAN%20(R1%20Nov%202021).pdf)
+* [Round 2: Research plan](files/OPS%20user%20research_%20View%20a%20CAN%20(R2%20April%202022).pdf)
 
 The goal of round 1 research (conducted November 2021) was to: 
 * Test our hypotheses for the scenarios in which a user would log into OPS and view the CANs they manage
