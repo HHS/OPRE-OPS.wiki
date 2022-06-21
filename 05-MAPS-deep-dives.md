@@ -4,11 +4,17 @@
 
 MAPS in a nutshell: MAPS users, their responsibilities, the work they do in MAPS, the work they do outside of MAPS, etc.
 
+## Tour of MAPS 
+
+[Tour of MAPS](files/Tour%20of%20MAPS.pdf) 
+
+A walkthrough of the user interface for the MAPS legacy system.
+
 ## MAPS inventory
 
 [MAPS inventory (PDF)](files/MAPS%20Inventory.pdf)
 
-Screenshots and notes about MAPS functionality
+Screenshots and notes about the functionality of MAPS.
 
 ## MAPS user feedback by module
 
