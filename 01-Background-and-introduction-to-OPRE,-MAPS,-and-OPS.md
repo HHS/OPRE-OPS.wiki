@@ -13,7 +13,7 @@ It is not a system of record, but rather consolidates all this information into 
 
 ## Video: MAPS explained
 
-[OPRE Product Owner Sheila Celentano explains MAPS (45 minutes)](https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7)
+** add video link - [OPRE Product Owner Sheila Celentano explains MAPS (45 minutes)](https://drive.google.com/drive/folders/1yxq4elAFzCZy3l0rb07wVZKBEqg0DOX7)
 
 ## Diagram: Tour of MAPS
 
