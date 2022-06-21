@@ -8,7 +8,7 @@
 * Project team members 
 
 ## User personas
-**still need to add:  [User personas scratchpad (PDF)](https://app.mural.co/t/gsa6/m/gsa6/1646242083047/035edcb212edcec7ab97b0fbd159754c48ce834)
+[OPRE Personas Scratchpad (PDF)](https://github.com/HHS/OPRE-OPS/files/8949886/OPRE.Personas.Scratchpad.pdf)
 
 # User needs
 
