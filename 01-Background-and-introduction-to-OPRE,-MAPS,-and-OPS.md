@@ -17,7 +17,7 @@ It is not a system of record, but rather consolidates all this information into 
 
 ## Diagram: Tour of MAPS
 
-[Tour of MAPS (PDF)](files/Tour%20of%20MAPS.pdf) 
+[Tour of MAPS (PDF)](files/Tour%20of%20MAPS.pdf) / [Mural](https://app.mural.co/t/gsa6/m/gsa6/1642820125533/1bdbb7c0148e41fee3770198e6daca5d1c359f74?sender=erinstrenio1697)
 
 This is an overview of MAPS with screenshots of the legacy system.
 
