@@ -17,7 +17,7 @@ It is not a system of record, but rather consolidates all this information into 
 
 ## Diagram: Tour of MAPS
 
-[Tour of MAPS (pdf)](files/Tour%20of%20MAPS.pdf) 
+[Tour of MAPS (PDF)](files/Tour%20of%20MAPS.pdf) 
 
 This is an overview of MAPS with screenshots of the legacy system.
 
@@ -28,4 +28,4 @@ OPRE’s Research Portfolio management System (OPS) is the new system replacing 
 While MAPS is infinitely better than the system it replaced, OPRE has grown and its procurement and budgeting needs have evolved from the time when MAPS was built. In addition, OPRE lacks a comprehensive system to support its portfolio management and workforce planning activities. MAPS was not designed to grow or scale in the ways OPRE needs.
 
 ## How OPRE messaged the transition from MAPS to OPS
-[Slide deck: Farewell MAPS, Hello OPS!](files/OPS%20OPRE%20All-Staff%20Presentation%20_%2010_6_21.pdf)
+[Slide deck: Farewell MAPS, Hello OPS! (PDF)](files/OPS%20OPRE%20All-Staff%20Presentation%20_%2010_6_21.pdf)
