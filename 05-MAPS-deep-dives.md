@@ -6,7 +6,7 @@ MAPS in a nutshell: MAPS users, their responsibilities, the work they do in MAPS
 
 ## Tour of MAPS 
 
-[Tour of MAPS](files/Tour%20of%20MAPS.pdf) 
+[Tour of MAPS (PDF)](files/Tour%20of%20MAPS.pdf) 
 
 A walkthrough of the user interface for the MAPS legacy system.
 
