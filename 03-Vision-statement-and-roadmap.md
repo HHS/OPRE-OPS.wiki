@@ -13,7 +13,7 @@ As we design and build OPS, we will seek to have the following impact:
 
 # Roadmap
 
-[OPS roadmap/storyboard (PDF)](files/OPS%20Roadmap%20_%20Storyboard.pdf) / [(Mural)](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520)
+[OPS roadmap/storyboard (PDF)](files/OPS%20Roadmap%20_%20Storyboard.pdf) / [(Mural)](https://app.mural.co/t/gsa6/m/gsa6/1630248640188/3105c3b385f17e2cedbc6c5bff2111ba59785520?sender=erinstrenio1697)
 
 ## What approach will we take?
 
