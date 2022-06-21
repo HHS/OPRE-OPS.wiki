@@ -10,7 +10,7 @@ OPRE started working with the 18F team within the General Services Administratio
 ## First phase of 18F work (March 2021 - May 2021)
 
 ### What did 18F find? 
-18F found that MAPS is not very easy to use, change, or adapt. [Here is the 18F team's preliminary findings](https://github.com/HHS/OPRE-OPS/files/8950505/MAPS-preliminary-findings-18F.pdf) from April 2021 and [the 18F team's technical evaluation of MAPS](files/Technical%20Evaluation%20Summary%2005_12_21.pdf) from May 2021. Below is a summary of the preliminary findings.
+18F found that MAPS is not very easy to use, change, or adapt. [Here is the 18F team's preliminary findings](https://github.com/HHS/OPRE-OPS/files/8950505/MAPS-preliminary-findings-18F.pdf) from April 2021 and [the team's technical evaluation of MAPS](files/Technical%20Evaluation%20Summary%2005_12_21.pdf) from May 2021. Below is a summary of the preliminary findings.
 
 **Product and usability:**
 * MAPS is a significant improvement over the paper-based processes OPRE used previously, so it serves worthwhile value.
