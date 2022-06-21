@@ -23,8 +23,8 @@ Moving forward, OPRE would like for OPS to have a concept of a "project" and a 
 # CAN wireframes
 
 * [Screens (Figma)](https://www.figma.com/file/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1366%3A4240) 
-* [Annotated wireframe screens (Mural) - WIP](files/OPS%20View%20a%20CAN%20Annotated%20wireframes%20(April%202022).pdf)
-* [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of those same screens
+* [Annotated wireframe screens (Mural)](files/OPS%20View%20a%20CAN%20Annotated%20wireframes%20(April%202022).pdf) - WIP
+* [Clickable prototype (Figma)](https://www.figma.com/proto/PKFlN0Bq23KkpNI325XSZk/OPS-CAN-wireframes?node-id=1377%3A9247&scaling=min-zoom&page-id=1366%3A4240&starting-point-node-id=1377%3A9247) of the same screens
 
 # User research on CANs
 
