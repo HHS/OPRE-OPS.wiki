@@ -22,5 +22,6 @@
 * [OPS user research_ View a CAN (R1 Nov 2021) (1).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R1%20Nov%202021)%20(1).pdf)
 * [OPS user research_ View a CAN (R1 Nov 2021).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R1%20Nov%202021).pdf)
 * [OPS user research_ View a CAN (R2 April 2022).pdf](files/OPS%20user%20research_%20View%20a%20CAN%20(R2%20April%202022).pdf)
-* [Technical Evaluation Summary 05_12_21.pdf](files/Technical%20Evaluation%20Summary%2005_12_21.pdf)
+* [Technical Evaluation Summary (May 2021)](files/Technical%20Evaluation%20Summary%2005_12_21.pdf)
 * [Tour of MAPS.pdf](files/Tour%20of%20MAPS.pdf)
+* [Preliminary findings of MAPS research (April 2021)](https://github.com/HHS/OPRE-OPS/files/8950505/MAPS-preliminary-findings-18F.pdf) 
