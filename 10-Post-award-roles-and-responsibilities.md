@@ -1,4 +1,35 @@
+# Meeting cadences
+
+Starting point:
+
+Sprint planning: every other Monday, 3pm
+Backlog refinement: alternate Monday, 3pm
+Retro
+Standups
+Standing cowork slot: Thursday, 1pm
+Demos
+
+- Amare will join all sprint ceremonies
+- Sheila copied for planning and refinement
+- With advance notice, Sheila can join for important decision points
+
+Preferences: meetings after 10am ET; Fridays free for heads-down work
+
+Meeting owner & scheduling: Jonathan (w/ Flexion team support)
+
+# Tools
+
+- Conversation & questions happen on Flexion's Slack
+- Documentation is stored in this wiki
+- DECISION NEEDED: A place for non-public information
+- Code and artifacts live in this GitHub repository
+- Hosting is via cloud.gov
+- DECISION NEEDED: CI/CD happens via CircleCI or GitHub Actions
+- DECISION NEEDED: Task tracking tool
+
 # OPRE staff
+
+Everybody is Eastern timezone for now
 
 ## Product owner
 
