@@ -12,7 +12,7 @@
 
 [MAPS database entity relationship diagrams (PDF)](files/MAPS%20database%20Entity%20Relationship%20Diagrams%20(ERD).pdf) / [(Mural):](https://app.mural.co/t/gsa6/m/gsa6/1622608829832/7942234b6970eb2f5b43ed8a5e318f82d0e64893?sender=amymok9512) Hand-made diagrams to show each database table and how it connects to its immediate neighbors. There are 88 tables; each table is on an 8×11 grid. 
 
-[MAPS database schema diagram (spreadsheet):](files/MAPS%20database%20schema%20diagram.pdf) Automatically-generated diagram of the entire MAPS database schema with all tables connected in one big diagram. It's the same database schema as the above, but might not be as easy to follow.
+[MAPS database schema diagram (PDF):](files/MAPS%20database%20schema%20diagram.pdf) Automatically-generated diagram of the entire MAPS database schema with all tables connected in one big diagram. It's the same database schema as the above, but might not be as easy to follow.
 
 [Data dictionary (spreadsheet):](files/Data%20Dictionary.xlsx) Definitions and context for terms used in the database. One tab for each table in the database. (88 tabs!) Still WIP.
 
