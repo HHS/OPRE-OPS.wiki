@@ -4,6 +4,10 @@
  
 [Docs folder in OPS prototype codebase repo:](https://github.com/HHS/OPRE-OPS/tree/main/docs) Engineering practices and guides
 
+[High level Architecture](https://github.com/HHS/OPRE-OPS/tree/main/docs/arch/HHS-ACF-OPS-Architecture-cloud.gov-infra.png)
+
+[Generic OPS App Architecture](https://github.com/HHS/OPRE-OPS/tree/main/docs/arch/HHS-ACF-OPS-Architecture-cloud.gov-infra.png)
+
 # MAPS legacy system
 
 [MAPS legacy codebase repo:](https://github.com/HHS/MAPS-app) An archive of MAPS Java code for reference
