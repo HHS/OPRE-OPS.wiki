@@ -18,7 +18,7 @@
 
 [MAPS database schema diagram (PDF):](files/MAPS%20database%20schema%20diagram.pdf) Automatically-generated diagram of the entire MAPS database schema with all tables connected in one big diagram. It's the same database schema as the above, but might not be as easy to follow.
 
-[Browsable data model (zip of html content)](files/9067421/maps-data-model-html.zip)
+[Browsable data model (zip of html content)](https://github.com/HHS/OPRE-OPS/files/9067421/maps-data-model-html.zip)
 
 
 
