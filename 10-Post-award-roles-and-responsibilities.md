@@ -4,10 +4,9 @@ Starting point:
 
 Sprint planning: every other Monday, 3pm   
 Backlog refinement: alternate Monday, 3pm  
-Retro  
-Standups  
-Standing cowork slot: Thursday, 1pm 
-Demos 
+Standing cowork slot: Tuesday and Thursday, 10am
+
+Ad-Hoc demos as needed outside of coworking time
 
 - Amare will join all sprint ceremonies
 - Sheila copied for planning and refinement
