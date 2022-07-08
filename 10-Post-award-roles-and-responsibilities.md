@@ -2,12 +2,12 @@
 
 Starting point:
 
-Sprint planning: every other Monday, 3pm
-Backlog refinement: alternate Monday, 3pm
-Retro
-Standups
-Standing cowork slot: Thursday, 1pm
-Demos
+Sprint planning: every other Monday, 3pm   
+Backlog refinement: alternate Monday, 3pm  
+Retro  
+Standups  
+Standing cowork slot: Thursday, 1pm 
+Demos 
 
 - Amare will join all sprint ceremonies
 - Sheila copied for planning and refinement
@@ -68,7 +68,7 @@ Additionally, there are various responsibilities that Sheila will either need to
 * Arrange product demos 
 
 ## Technical lead
-This role is currently being created, and will be filled by a contractor provided on OPRE’s staff augmentation contract.
+Amare Beza serves this role
 
 This role’s responsibilities include:
 
