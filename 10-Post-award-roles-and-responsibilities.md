@@ -37,6 +37,7 @@ Sheila Celentano serves this role, in addition to her role as the financial mana
 This role’s responsibilities include:
 
 * Contract administration
+  * Contracting Officer's Representative (COR)
   * Manage the OPS contract
   * Accept vendor code
 
@@ -71,7 +72,7 @@ Amare Beza serves this role
 
 This role’s responsibilities include:
 
-* Oversight of technical wok
+* Oversight of technical work
   * Review code security
   * Review documentation
   * Check code quality
