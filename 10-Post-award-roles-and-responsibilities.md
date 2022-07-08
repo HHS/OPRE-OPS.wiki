@@ -111,6 +111,8 @@ This role’s responsibilities include:
 
 # Vendor staff
 
+In no particular order: Tim Donaworth, Kim Schulke, Jonathan Nalley, and Peter Kendall
+
 ## Work visible to OPRE
 * Report on progress to stakeholders
 * Provide design artifacts
