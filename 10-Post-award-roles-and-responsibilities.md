@@ -2,9 +2,9 @@
 
 Starting point:
 
-Sprint planning: every other Monday, 3pm   
-Backlog refinement: alternate Monday, 3pm  
-Standing cowork slot: Tuesday and Thursday, 10am
+Sprint planning: every other Monday
+Backlog refinement: alternate Monday
+Standing cowork slot: Tuesday and Thursday
 
 Ad-Hoc demos as needed outside of coworking time
 
@@ -12,25 +12,25 @@ Ad-Hoc demos as needed outside of coworking time
 - Sheila copied for planning and refinement
 - With advance notice, Sheila can join for important decision points
 
-Preferences: meetings after 10am ET; Fridays free for heads-down work
+Preferences: meetings not before 10am ET; Fridays free for heads-down work
 
 Meeting owner & scheduling: Jonathan (w/ Flexion team support)
 
 # Tools
 
-- Conversation & questions happen on Flexion's Slack
+- Conversation & questions happen on Flexion's Slack workspace
 - Documentation is stored in this wiki
 - DECISION NEEDED: A place for non-public information
-- Code and artifacts live in this GitHub repository
-- Hosting is via cloud.gov
 - DECISION NEEDED: CI/CD happens via CircleCI or GitHub Actions
 - DECISION NEEDED: Task tracking tool
 
+See [Technical Decisions](08 Technical documents#architectural-and-technical-decisions) for additional related content.
+
 # OPRE staff
 
-Everybody is Eastern timezone for now
+Everybody is in the Eastern timezone for now
 
-## Product owner
+## Product Owner
 
 Sheila Celentano serves this role, in addition to her role as the financial management lead for OPRE. 
 
@@ -89,7 +89,7 @@ This role’s responsibilities include:
   * Recommend production pushes
   * Provide OCIO info to S&P team
 
-## Security & privacy team
+## Security & Privacy team
 
 This team is composed of Jy’nan and Aaron. This team is expected to support the OPS team with compliance expertise throughout the course of development.
 
