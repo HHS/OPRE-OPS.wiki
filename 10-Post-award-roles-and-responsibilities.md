@@ -16,15 +16,14 @@ Preferences: meetings not before 10am ET; Fridays free for heads-down work
 
 Meeting owner & scheduling: Jonathan (w/ Flexion team support)
 
-# Tools
+# Collaboration Tooling
 
 - Conversation & questions happen on Flexion's Slack workspace
 - Documentation is stored in this wiki
 - DECISION NEEDED: A place for non-public information
-- DECISION NEEDED: CI/CD happens via CircleCI or GitHub Actions
-- DECISION NEEDED: Task tracking tool
+- GitHub Projects will be used to track tasks and stories
 
-See [Technical Decisions](08 Technical documents#architectural-and-technical-decisions) for additional related content.
+See [Technical Decisions](wiki/08-Technical-documents#architectural-and-technical-decisions) for additional related content about OPS itself.
 
 # OPRE staff
 
