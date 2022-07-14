@@ -1,6 +1,6 @@
-# OPS prototype
+# OPS
 
-[OPS codebase repo:](https://github.com/HHS/OPRE-OPS#readme) A prototype in Python and Django
+[OPS codebase repo:](https://github.com/HHS/OPRE-OPS#readme)
  
 [Docs folder in OPS prototype codebase repo:](https://github.com/HHS/OPRE-OPS/tree/main/docs) Engineering practices and guides
 
