@@ -71,24 +71,3 @@ New workflows and features to deliver on the broader vision of OPS could include
 * Better support for Congressional reporting
 * Integrations with UFMS and other systems of record to pull data automatically
 
-# Milestones
-
-**Milestone 0: Prep & Set Up**
-
-Set up team processes; document initial tech choices; document database migration options; determine ATO initiation timeline.
-
-**Milestone 0.5: Product Vision & Roadmap**
-
-Develop an initial vision for what problems a new system is expected to address and the impact it would have. Develop a roadmap that breaks down how we will build the new system.
-
-**Milestone 1: “Hello World”**
-
-Set up a prototyping environment using the tech stack and architecture decided on in Milestone 0.
-
-**Milestone 2: Database Migration Test**
-
-Test the database migration path decided on in Milestone 0.
-
-**Milestone 3: Display Dummy Data**
-
-Develop minimal data tables and dummy data to elicit feedback on the data model.
