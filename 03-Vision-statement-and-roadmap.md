@@ -9,6 +9,7 @@ With this system, it will be easy for OPRE to plan and manage projects so they c
 As we design and build OPS, we will seek to have the following impact:
 * OPRE has a single source of truth about projects that has relevant, accurate data that any staff can easily access
 * Budget and administrative tasks can be completed quickly, easily, and independently
+* Reliance on and usage of spreadsheets and human-induced email-based communication is reduced.
 * The system can be updated and modified more efficiently and with less risk.
 
 # Roadmap
