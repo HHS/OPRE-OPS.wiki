@@ -2,7 +2,7 @@
 
 [OPS codebase repo:](https://github.com/HHS/OPRE-OPS#readme)
  
-[Docs folder in OPS prototype codebase repo:](https://github.com/HHS/OPRE-OPS/tree/main/docs) Engineering practices and guides
+[Docs folder in OPS repo:](https://github.com/HHS/OPRE-OPS/tree/main/docs) Engineering practices and guides
 
 [High level Architecture](https://github.com/HHS/OPRE-OPS/tree/main/docs/arch/HHS-ACF-OPS-Architecture-cloud.gov-infra.png)
 
