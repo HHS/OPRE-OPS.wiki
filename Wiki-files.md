@@ -3,8 +3,6 @@
 * [Lifecycle of a contract.pdf](https://github.com/HHS/OPRE-OPS/files/8950853/Lifecycle.of.a.contract.pdf)
 * [MAPS Inventory.pdf](files/MAPS%20Inventory.pdf)
 * [MAPS User Feedback by Module (de-identified) .xlsx](files/MAPS%20User%20Feedback%20by%20Module%20(de-identified)%20.xlsx)
-* [MAPS database Entity Relationship Diagrams (ERD).pdf](files/MAPS%20database%20Entity%20Relationship%20Diagrams%20(ERD).pdf)
-* [MAPS database schema diagram.pdf](files/MAPS%20database%20schema%20diagram.pdf)
 * [Mapping MAPS.pdf](files/Mapping%20MAPS.pdf)
 * [OPS CANs module.xlsx](files/OPS%20CANs%20module.xlsx)
 * [OPS Contracts Module.pdf](files/OPS%20Contracts%20Module.pdf)
