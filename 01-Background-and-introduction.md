@@ -1,3 +1,6 @@
+# What is OPS?
+OPRE’s Portfolio management System (OPS) is a new system currently being designed and developed to...
+
 # Who is OPRE?
 The Office of Planning, Research, and Evaluation (OPRE) is part of the Administration for Children and Families (ACF), which is part of the Department of Health and Human Services (HHS). OPRE organizes and executes research that supports many of ACF’s programs (like Head Start). This includes evaluations of existing programs, explorations of innovative approaches to helping low-income children and families, research syntheses, and descriptive and exploratory studies. They largely contract out for these research services.
 
@@ -6,8 +9,7 @@ OPRE staff plan and manage research, evaluation, and data projects to build evid
 The information and workflows they need to fulfill these responsibilities are spread out across numerous HHS-owned systems and manually-compiled documents, and require coordination among several people & multiple steps. This is cumbersome, inefficient, and error-prone, taking time and bandwidth away from mission work.
 
 
-# What is OPS?
-OPRE’s Research Portfolio management System (OPS) is the new system replacing MAPS.
+
 
 
 # How it all Began
