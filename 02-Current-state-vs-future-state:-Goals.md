@@ -12,6 +12,22 @@ OPRE staff, meanwhile, have to remember to update their project information in m
 
 Management and research staff need information about the projects that are being worked on across OPRE, including the research description, topic(s), population(s), method(s), etc, and the amount being spent so that they can plan their research activities, report on those activities, and make cross-project connections.
 
+# Real-time budget data
+
+### Current state of MAPS
+
+It can be difficult to figure out how to pull the numbers they track most often from MAPS, and they often need to export and stitch together multiple pieces of data to get the summaries they want, which is brittle to maintain.
+
+The Budget Team, meanwhile, is often asked to pull and stitch together these reports for other staff because it is so confusing.
+
+Permissions are overly restrictive, making it difficult for people on shared projects to see everything they need.
+
+Statuses are not tracked as granularly as needed, making it difficult to get an accurate read on budget availability. Staff need to email requests to the Budget Team rather than make requests through the system.
+
+### Future state of OPS
+
+Project Leads, Team Leaders, Division Directors, and the Office of the Director need to see how much money is available and how much has been spent so that they can plan and manage their budgets to ensure they neither overspend nor underspend.
+
 # Agreements & invoicing
 
 ### Current state of MAPS
@@ -41,22 +57,6 @@ Shared costs and fees are not displayed in all the places a Project Lead needs, 
 ### Future state of OPS
 
 The Budget Team needs to allocate fees and shared costs so that these can be accounted for in budgets.
-
-# Real-time budget data
-
-### Current state of MAPS
-
-It can be difficult to figure out how to pull the numbers they track most often from MAPS, and they often need to export and stitch together multiple pieces of data to get the summaries they want, which is brittle to maintain.
-
-The Budget Team, meanwhile, is often asked to pull and stitch together these reports for other staff because it is so confusing.
-
-Permissions are overly restrictive, making it difficult for people on shared projects to see everything they need.
-
-Statuses are not tracked as granularly as needed, making it difficult to get an accurate read on budget availability. Staff need to email requests to the Budget Team rather than make requests through the system.
-
-### Future state of OPS
-
-Project Leads, Team Leaders, Division Directors, and the Office of the Director need to see how much money is available and how much has been spent so that they can plan and manage their budgets to ensure they neither overspend nor underspend.
 
 # Workforce planning
 
