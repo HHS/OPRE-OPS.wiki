@@ -15,7 +15,7 @@ _As of February 2024_
 
 
 
-_* Interview hours do not include hours spent with our main stakeholders and SMEs every Tuesday and Thursday_
+_* Interview time does not include hours spent with our main stakeholders and SMEs every Tuesday and Thursday_
 <br/>
 _* Session #s are greater than # users engaged because some people participated more than once_
 
