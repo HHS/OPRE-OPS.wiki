@@ -1,18 +1,22 @@
 # What is OPS?
 OPRE’s Portfolio management System (OPS) is a new system currently being designed and developed.
 
-OPS will empower managers and staff with the visibility they need into OPRE’s research, evaluation, and data activities, as well as streamline budget and administrative tasks.
+OPS will empower managers and staff with the visibility they need into OPRE’s research, evaluation, and data activities, as well as streamline budget and administrative tasks. With this system, it will be easy for OPRE to plan and manage projects so they can spend less time managing the work and more time building evidence to improve the lives of children and families.
 
-With this system, it will be easy for OPRE to plan and manage projects so they can spend less time managing the work and more time building evidence to improve the lives of children and families.
-
-
-# Who is OPRE?
+### Who is OPRE?
 The Office of Planning, Research, and Evaluation (OPRE) is part of the Administration for Children and Families (ACF), which is part of the Department of Health and Human Services (HHS). OPRE organizes and executes research that supports many of ACF’s programs (like Head Start). This includes evaluations of existing programs, explorations of innovative approaches to helping low-income children and families, research syntheses, and descriptive and exploratory studies. They largely contract out for these research services.
 
-# What challenges does OPRE face?
+### What challenges does OPRE face?
 OPRE staff plan and manage research, evaluation, and data projects to build evidence to improve the lives of children and families. This work involves administrative responsibilities related to procurement, budgeting, portfolio management, and workforce planning. 
 The information and workflows they need to fulfill these responsibilities are spread out across numerous HHS-owned systems and manually-compiled documents, and require coordination among several people & multiple steps. This is cumbersome, inefficient, and error-prone, taking time and bandwidth away from mission work.
 
+### What are our goals?
+As we design and build OPS, we will seek to have the following impact:
+
+OPRE has a single source of truth about projects that has relevant, accurate data that any staff can easily access
+Budget and administrative tasks can be completed quickly, easily, and independently
+Reliance on and usage of spreadsheets and human-induced email-based communication is reduced.
+The system can be updated and modified more efficiently and with less risk.
 
 
 
