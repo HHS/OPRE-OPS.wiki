@@ -1,5 +1,5 @@
 # Who is OPRE?
-Office of Planning, Research, and Evaluation (OPRE) is part of the Administration for Children and Families (ACF), which is part of the Department of Health and Human Services (HHS). OPRE organizes and executes research that supports many of ACF’s programs (like Head Start). This includes evaluations of existing programs, explorations of innovative approaches to helping low-income children and families, research syntheses, and descriptive and exploratory studies. They largely contract out for these research services.
+The Office of Planning, Research, and Evaluation (OPRE) is part of the Administration for Children and Families (ACF), which is part of the Department of Health and Human Services (HHS). OPRE organizes and executes research that supports many of ACF’s programs (like Head Start). This includes evaluations of existing programs, explorations of innovative approaches to helping low-income children and families, research syntheses, and descriptive and exploratory studies. They largely contract out for these research services.
 
 # What challenges does OPRE face?
 
