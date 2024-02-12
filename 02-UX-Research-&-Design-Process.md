@@ -1,4 +1,7 @@
 # Human-centered Design
+We take a human-centered design approach to building OPS. Users are involved in every step of the process. Design solutions connect directly to user needs, values and experiences discovered through research and co-design activities. We continuously evolve our designs and plan to test and improve them with users. We embrace the mindset that nothing is ever done and there's always room for improvement.
+
+### The HCD process
 * Frame & plan
 * Research
 * Synthesize
@@ -7,8 +10,6 @@
 * Build
 * Test & refine
 
-# Vertical Slices
-* 
 
 
 # Types of research
