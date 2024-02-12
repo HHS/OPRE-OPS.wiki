@@ -19,3 +19,12 @@ While MAPS is infinitely better than the system it replaced, OPRE has grown and 
 
 ## How OPRE messaged the transition from MAPS to OPS
 [Slide deck: Farewell MAPS, Hello OPS! (PDF)](files/OPS%20OPRE%20All-Staff%20Presentation%20_%2010_6_21.pdf)
+
+Why did OPRE bring GSA in?
+OPRE started working with the 18F team within the General Services Administration (GSA) in March 2021 to assess the sustainability of MAPS (a 12-year-old system) from a technical, security, usability, and cost perspective and get advice on what OPRE should do with the system moving forward.
+
+Who is 18F?
+18F is an office within GSA that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. We’re a team of engineers, product managers, designers, and acquisition specialists.
+
+What did 18F recommend?
+18F recommended that OPRE rebuild rather than improve upon MAPS. 18F assisted OPRE in getting a vendor to build and maintain the system and maintain it long-term. During this phase of work, 18F learned that OPRE had several other tasks that they wanted to be able to do more easily that had to do with managing their research projects and staff. Together, we aligned on an expanded vision for the new system, which they have named OPRE’s Research Portfolio management System (OPS).
