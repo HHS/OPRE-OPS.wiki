@@ -1,3 +1,4 @@
+### Research Purpose
 OPRE needs a way to view groups of work as “portfolios”. In the legacy system, budget data was organized by funding source, known as a CAN (common accounting number). However, this does not meet the needs of OPRE to view project and budget information across CANs and to instead categorize the information by a broader level. Because of this, they have to compile the information manually which is inconvenient and time consuming. OPS will be designed to align with OPRE’s organizational structure (Divisions and Portfolios) so it's easier to track their work across funding sources.
 
 ### Research Goals
