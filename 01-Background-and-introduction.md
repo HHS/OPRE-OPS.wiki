@@ -2,29 +2,29 @@
 The Office of Planning, Research, and Evaluation (OPRE) is part of the Administration for Children and Families (ACF), which is part of the Department of Health and Human Services (HHS). OPRE organizes and executes research that supports many of ACF’s programs (like Head Start). This includes evaluations of existing programs, explorations of innovative approaches to helping low-income children and families, research syntheses, and descriptive and exploratory studies. They largely contract out for these research services.
 
 # What challenges does OPRE face?
-
 OPRE staff plan and manage research, evaluation, and data projects to build evidence to improve the lives of children and families. This work involves administrative responsibilities related to procurement, budgeting, portfolio management, and workforce planning. 
 The information and workflows they need to fulfill these responsibilities are spread out across numerous HHS-owned systems and manually-compiled documents, and require coordination among several people & multiple steps. This is cumbersome, inefficient, and error-prone, taking time and bandwidth away from mission work.
 
-# What is MAPS?
-MAPS (Management and Accounting of Projects System) is a back-office web application created in 2012 for OPRE to centralize and simplify procurement- and budget-related activities so that staff could spend more time focused on research. MAPS allows OPRE research, management, operations, and budget staff to communicate about planned and in progress procurement actions and agreements, authorize payments, and track spending. 
-
-It is not a system of record, but rather consolidates all this information into one place to streamline procurement and budgetary activities.
 
 # What is OPS?
 OPRE’s Research Portfolio management System (OPS) is the new system replacing MAPS.
 
-## Why is OPS replacing MAPS?
-While MAPS is infinitely better than the system it replaced, OPRE has grown and its procurement and budgeting needs have evolved from the time when MAPS was built. In addition, OPRE lacks a comprehensive system to support its portfolio management and workforce planning activities. MAPS was not designed to grow or scale in the ways OPRE needs.
 
-## How OPRE messaged the transition from MAPS to OPS
-[Slide deck: Farewell MAPS, Hello OPS! (PDF)](files/OPS%20OPRE%20All-Staff%20Presentation%20_%2010_6_21.pdf)
-
-Why did OPRE bring GSA in?
+# How it all Began
+### Working with 18F
 OPRE started working with the 18F team within the General Services Administration (GSA) in March 2021 to assess the sustainability of MAPS (a 12-year-old system) from a technical, security, usability, and cost perspective and get advice on what OPRE should do with the system moving forward.
 
-Who is 18F?
+### Who is 18F?
 18F is an office within GSA that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. We’re a team of engineers, product managers, designers, and acquisition specialists.
 
-What did 18F recommend?
+### What is MAPS?
+MAPS (Management and Accounting of Projects System) is a back-office web application created in 2012 for OPRE to centralize and simplify procurement- and budget-related activities so that staff could spend more time focused on research. MAPS allows OPRE research, management, operations, and budget staff to communicate about planned and in progress procurement actions and agreements, authorize payments, and track spending. It is not a system of record, but rather consolidates all this information into one place to streamline procurement and budgetary activities.
+
+While MAPS is infinitely better than the system it replaced, OPRE has grown and its procurement and budgeting needs have evolved from the time when MAPS was built. In addition, OPRE lacks a comprehensive system to support its portfolio management and workforce planning activities. MAPS was not designed to grow or scale in the ways OPRE needs.
+
+
+### What did 18F recommend?
 18F recommended that OPRE rebuild rather than improve upon MAPS. 18F assisted OPRE in getting a vendor to build and maintain the system and maintain it long-term. During this phase of work, 18F learned that OPRE had several other tasks that they wanted to be able to do more easily that had to do with managing their research projects and staff. Together, we aligned on an expanded vision for the new system, which they have named OPRE’s Research Portfolio management System (OPS).
+
+### How OPRE messaged the transition from MAPS to OPS
+[Slide deck: Farewell MAPS, Hello OPS! (PDF)](files/OPS%20OPRE%20All-Staff%20Presentation%20_%2010_6_21.pdf)
