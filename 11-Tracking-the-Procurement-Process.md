@@ -2,7 +2,7 @@
 
 ### Research Goals
 
-### Research Methods
+### Methods
 
 ### Engagement Groups
 
