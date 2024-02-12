@@ -11,7 +11,7 @@
 * 
 
 
-# Types of research we use on this project
+# Types of research
 We consider OPRE staff active participants in the design and direction of OPS. Continuous feedbackloops and an iterative approach are key. To ensure this new system is designed directly around their needs, we use a combination of generative and evaluative research methods.
 
 ### Generative Research
