@@ -1,5 +1,5 @@
 ### Research Purpose
-OPRE needs a way to implement oversight of their budget within each Portfolio, Division and across the organization as a whole. Planning is a collaborative process across OPRE staff including CORs, Team Leaders, Division Directors and the Budget Team and they need a clear understanding of their budget status and planning in order to make decisions.
+OPRE needs a way to implement oversight of their budget within each Portfolio, Division and across the organization as a whole. Planning is a collaborative process across OPRE staff including CORs, Team Leaders, Division Directors and the Budget Team and they need a clear understanding of their budget status and planning in order to make decisions. As budget lines change from Draft to Planned, Planned to Executing and Executing to Obligated, approvals and oversight will be needed.
 
 ### Research Goals
 * Understand the current process for planning and decision-making
