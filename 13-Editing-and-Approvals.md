@@ -8,6 +8,7 @@ Throughout all of these phases of development, as things change from draft to ob
 * Clarify what data can be edited without an approval and what data needs an approval
 * Discuss how notifications can improve transparency and awareness on the non-approval items
 * Identify options to make editing/approvals as easy as possible
+* Incorporate a way to trigger approvals outside of the status change approvals we already have in place
 
 ### Methods
 * 1:1 interviews
