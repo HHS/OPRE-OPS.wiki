@@ -32,7 +32,7 @@ _A starting list of user needs for OPS_
 
 
 # User pain points
-_A few pain points OPS will work to resolve_
+_A few MAPS pain points OPS is intended to resolve_
 * The legacy system isn't intuitive
 * The UI is confusing and cluttered
 * View access is limited
@@ -41,7 +41,7 @@ _A few pain points OPS will work to resolve_
 * The procurement process/milestones aren't aligned with their process
     * It's difficult to track progress and collaboration with external parties
 * The dashboards and tables don't provide what they need
-* They need to create workarounds via Excel Spreadsheets to get the data they need
+* Users need to create workarounds via spreadsheets to get the data they need
     * There is no real-time view of the data
 * Managing permissions is difficult
 * It’s hard to know if the information in the system is up to date and when things were changed/why
