@@ -1,5 +1,5 @@
 ### Research Purpose
-OPRE needs a way to outline the structure of a contract using Services Components. Building off our current model of Projects, Agreements and Budget Lines, Services Components will be incorporated to further organize information related to an agreement such as the scope of work (what will happen) and the timeframe the work will take place (when they will do it).
+OPRE needs a way to outline the structure of a contract using Services Components. Building off our current model of Projects, Agreements and Budget Lines, Services Components will be incorporated to further organize information related to an agreement such as the scope of work and the timeframe the work will take place.
 
 ### Research Goals
 * Understand how Services Components are used currently
