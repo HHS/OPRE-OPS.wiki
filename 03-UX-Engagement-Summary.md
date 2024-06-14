@@ -1,6 +1,6 @@
 # A summary of our user engagement so far
 
-_As of February 2024_
+_As of June 2024_
 
 ### Total interview sessions = 45
 ### Total interview time = 28 hours: 27 minutes: 29 seconds
