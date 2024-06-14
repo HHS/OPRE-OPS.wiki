@@ -2,7 +2,7 @@
 
 _As of February 2024_
 
-### Total interview sessions = 40
+### Total interview sessions = 45
 ### Total interview time = 28 hours: 27 minutes: 29 seconds
 ### Total users engaged = 21 OPRE staff across all 4 Divisions
 
