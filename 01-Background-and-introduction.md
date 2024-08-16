@@ -18,7 +18,7 @@ As we design and build OPS, we will seek to have the following impact:
 * Reliance on and usage of spreadsheets and human-induced email-based communication is reduced.
 * OPS can be updated and modified more efficiently and with less risk.
 
-More details on OPS goals can be found [here](../05-Current-state-vs-future-state:-Goals). 
+More details on OPS goals can be found [here](./05-Current-state-vs-future-state:-Goals). 
 
 
 # How it all Began
