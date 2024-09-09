@@ -3,7 +3,7 @@
 OPRE needs a way to track the different stages of their planning process and contract lifecycle. This includes tracking budget/financial aspects, as well as research/project related aspects, in addition to keeping an eye on timelines for each fiscal year and any funding requirements. In OPS, tracking the status of their budget and projects will be accomplished through a budget line status which shows the current state of their money and how it's being used.
 
 ## Service Blueprint
-In order to build a shared understanding of this process, The OPS team created a service blueprint to visualize the various steps as they relate to each status. At each point in the process, the blueprint describes:
+In order to build a shared understanding of this process, the OPS team created a service blueprint to visualize the various steps as they relate to each status. At each point in the process, the blueprint describes:
 * an overview or high-level description of the tasks and activities
 * what's happening at an organizational level at OPRE
 * what users will do at an application-level inside the system (OPS)
