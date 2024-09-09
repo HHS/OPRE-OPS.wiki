@@ -7,7 +7,7 @@ In order to build a shared understanding of this process, the OPS team created a
 * an overview or high-level description of the tasks and activities
 * what's happening at an organizational level at OPRE
 * what users will do at an application-level inside the system (OPS)
-* who is involved at each step and what their responsibilities will be
+* who is involved at each step and what their responsibilities are
 
 In the future, the development team plans to use this service blueprint as a foundation to assess the user experience, and to identify pain points and bright spots in how OPRE staff experience each step. The service blueprint will then be updated to layer in usability outcomes and quotes from OPRE Division Directors, Team Leaders, CORs and other users. This will help the development team to identify what parts of the process could be improved or modified to make tracking OPRE's planning easier and more intuitive.
 
