@@ -9,7 +9,7 @@ In order to build a shared understanding of this process, The OPS team created a
 * what users will do at an application-level inside the system (OPS)
 * who is involved at each step and what their responsibilities will be
 
-In the future, the team plans to use this service blueprint as a foundation to assess the user experience, and to identify pain points and bright spots in how OPRE staff experiences each step. We will then update the visual to include usability outcomes and quotes from OPRE staff. This will help the team to identify what parts of the process could be improved or modified to make tracking OPRE's planning easier and more intuitive.
+In the future, the team plans to use this service blueprint as a foundation to assess the user experience, and to identify pain points and bright spots in how OPRE staff experiences each step. The service blueprint will then be updated to layer in usability outcomes and quotes from OPRE staff. This will help the team to identify what parts of the process could be improved or modified to make tracking OPRE's planning easier and more intuitive.
 
 ![OPS Contract Lifecycle](https://github.com/user-attachments/assets/2caf8e58-8430-4690-bef7-41a54be7f028)
 
