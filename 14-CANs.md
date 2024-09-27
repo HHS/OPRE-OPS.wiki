@@ -11,7 +11,7 @@ _(needs to be adjusted) In the legacy system, it was difficult to follow edits o
     * When and why are different data edited?
     * Who is responsible for editing a CAN?
 * How is the design interpreted?
-    * Does the wording/labels make sense?
+    * Do the wording/labels make sense?
     * Is there anything missing?
 * Explore options to display a list of CANs
     * What information is important to see at a high-level?
