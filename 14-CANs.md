@@ -29,4 +29,4 @@ Every agreement has a lot of data associated with it; a description of if, diffe
 * CORs or other Team Members-------
 
 ### Research Plans
-18F created the [research plan](https://docs.google.com/document/d/1ifqv2F6OSN-uMHPwC_9iKpc5RLubUEZz0CKBXTYRotM/edit?usp=drive_link) and initial designs/prototypes. From it, 18F developed various research summaries and take-aways that weere a valuable starting point for us.
+18F created the initial [research plan](https://docs.google.com/document/d/1ifqv2F6OSN-uMHPwC_9iKpc5RLubUEZz0CKBXTYRotM/edit?usp=drive_link) and designs/prototypes. From it, 18F developed various research summaries and take-aways that weere a valuable starting point for us.
