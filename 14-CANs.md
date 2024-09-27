@@ -26,4 +26,4 @@ _(needs to be adjusted) In the legacy system, it was difficult to follow edits o
 * Budget Team
 
 ### Research Plans
-18F created the initial [research plan](https://docs.google.com/document/d/1ifqv2F6OSN-uMHPwC_9iKpc5RLubUEZz0CKBXTYRotM/edit?usp=drive_link) and designs/prototypes. From it, 18F developed various research summaries and take-aways that were a valuable starting point for us. We then brainstormed and ideated on how best CANs can be imported and updated year after year.
+18F created the initial [research plan](https://drive.google.com/file/d/1ORu8urJdoDLAKms9dJPnxXMHQkEL72Rm/view?usp=sharing) and draft designs/prototypes. The research from 18F was a valuable starting point for the OPS team and saved us some time to start designing without needing to do much additional research
