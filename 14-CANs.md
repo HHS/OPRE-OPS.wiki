@@ -3,8 +3,6 @@ OPRE needs a way to “deep-dive” into individual CANs as well as view multipl
 
 Each CAN has a lot of data associated with it; a description of its use, funding codes, budget information, spending across the budget lines using it, and more. All of this data is imported each fiscal year and updated as the CAN's budget and funding changes. 
 
-_(needs to be adjusted) In the legacy system, it was difficult to follow edits on an agreement and there was little transparency into why something changed and who changed it. This caused stress and uncertainty and people often had to email around to find out why something changed or if the change was intentional. To address this challenge, OPS be designed to foster transparency, making agreements viewable by anyone, but only editable by team members, as well as tracking an agreement history with a log of what changed, when and by who._
-
 ### Research Goals
 * Explore options to display all attributes of a CAN
     * What information is most important?
@@ -16,7 +14,8 @@ _(needs to be adjusted) In the legacy system, it was difficult to follow edits o
 * How is the design interpreted?
     * Do the wording/labels make sense?
     * Is there anything missing?
-
+* Where do CAN budget and funding details come from?
+    * Does this information change? If so, when?
 
 ### Methods
 * 1:1 interviews
