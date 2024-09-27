@@ -9,7 +9,7 @@ _(needs to be adjusted) In the legacy system, it was difficult to follow edits o
 * Explore options to display all attributes of a CAN
     * What information is most important?
     * When and why are different data edited?
-    * By who?
+    * Who is responsible for editing a CAN?
 * How is the design interpreted?
     * Does the wording/labels make sense?
     * Is there anything missing?
