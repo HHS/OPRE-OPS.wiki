@@ -10,12 +10,13 @@ _(needs to be adjusted) In the legacy system, it was difficult to follow edits o
     * What information is most important?
     * When and why are different data edited?
     * Who is responsible for editing a CAN?
-* How is the design interpreted?
-    * Do the wording/labels make sense?
-    * Is there anything missing?
 * Explore options to display a list of CANs
     * What information is important to see at a high-level?
     * What filters would be helpful?
+* How is the design interpreted?
+    * Do the wording/labels make sense?
+    * Is there anything missing?
+
 
 ### Methods
 * 1:1 interviews
