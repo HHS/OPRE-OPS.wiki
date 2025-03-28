@@ -28,10 +28,10 @@ OPRE started working with the 18F team in March 2021 to assess the sustainabilit
 ### Who is 18F?
 18F is a multi-disciplinary office within GSA that partners with agencies on projects like modernizing software development processes, improving public-facing services like websites, and digitizing and streamlining internal systems. 
 
-### What is MAPS?
-MAPS (Management and Accounting of Projects System) is a back-office web application created in 2012 for OPRE to centralize and simplify procurement- and budget-related activities so that staff could spend more time focused on research. MAPS allows OPRE research, management, operations, and budget staff to communicate about planned and in-progress procurement actions and agreements, authorize payments, and track spending. It is not a system of record, but rather consolidates all this information into one place to streamline procurement and budgetary activities.
+### What was MAPS?
+MAPS (Management and Accounting of Projects System) was a back-office web application created in 2012 for OPRE to centralize and simplify procurement- and budget-related activities so that staff could spend more time focused on research. MAPS allowed OPRE research, management, operations, and budget staff to communicate about planned and in-progress procurement actions and agreements, authorize payments, and track spending. It was not a system of record, but rather consolidated all this information into one place to streamline procurement and budgetary activities.
 
-While MAPS is infinitely better than the system it replaced, OPRE has grown and its procurement and budgeting needs have evolved from the time when MAPS was built. In addition, OPRE lacks a comprehensive system to support its portfolio management and workforce planning activities. MAPS was not designed to grow or scale in the ways OPRE needs.
+While MAPS was better than the system it replaced, OPRE has grown and its procurement and budgeting needs evolved from the time when MAPS was built and in use. In addition, OPRE lacks a comprehensive system to support its portfolio management and workforce planning activities. MAPS was not designed to grow or scale in the ways OPRE needs. MAPS was decommissioned in early 2025.
 
 
 ### What did 18F recommend?
